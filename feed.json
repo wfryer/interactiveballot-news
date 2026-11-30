@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:17:09Z",
+ "generatedAt": "2026-11-30T16:32:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,8 +119,8 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 24,
-    "newest": "2026-11-20T16:17:13Z"
+    "itemCount": 25,
+    "newest": "2026-11-30T16:23:55Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "3fbc8b5ab9d1",
+   "source": "cardinalpine",
+   "title": "Gas prices are about to jump in North Carolina. Here’s why",
+   "url": "https://cardinalpine.com/news/gas-prices-about-to-jump-north-carolina/",
+   "published": "2026-11-30T16:23:55Z",
+   "summary": "The political calculation behind gas prices in North Carolina. Plus: Self-driving cars speed up, and littering fines skyrocket. The post Gas prices are about to jump in North Carolina. Here’s why appeared first on Cardinal & Pine ."
+  },
   {
    "id": "8192a85a0d26",
    "source": "carolinapublicpress",
