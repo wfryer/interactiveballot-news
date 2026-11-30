@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T14:02:18Z",
+ "generatedAt": "2026-11-30T14:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-11-25T18:05:52Z"
+    "newest": "2026-11-30T14:00:00Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "4532e7fa6ccd",
+   "source": "wfae",
+   "title": "Next year's NC legislature will have a record number of women",
+   "url": "https://www.wfae.org/2026-11-30/nc-legislature-record-number-of-women",
+   "published": "2026-11-30T14:00:00Z",
+   "summary": "The 2027 legislature will have 60 women in the House and Senate, up from 52 this year. The legislature also will have more Black lawmakers next year due to the midterm election results."
+  },
   {
    "id": "121b3ba9f1d4",
    "source": "wunc",
@@ -1600,14 +1608,6 @@
    "url": "https://www.carolinajournal.com/dems-flip-2-cabarrus-county-nc-house-seats/",
    "published": "2026-11-04T03:55:16Z",
    "summary": "Two Republican incumbents for Cabarrus County's NC House delegation, Reps. Brian Echevarria and Jonathan Almond, have lost their races for re-election. The post Dems flip 2 Cabarrus County NC House seats appeared first on Carolina Journal ."
-  },
-  {
-   "id": "6932da8f48d6",
-   "source": "wfae",
-   "title": "Democrats sweep Cabarrus school board seats; voters reject bonds",
-   "url": "https://www.wfae.org/politics/2026-11-03/democrats-sweep-cabarrus-school-board-seats-voters-reject-bonds",
-   "published": "2026-11-04T03:55:13Z",
-   "summary": "Democrats won all three contested seats on the Cabarrus County school board Tuesday, reflecting the party's wins down the ballot in a historically Republican-dominated county."
   },
   {
    "id": "cdfedecd117d",
