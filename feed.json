@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T14:17:09Z",
+ "generatedAt": "2026-11-30T16:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,8 +59,8 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 10,
-    "newest": "2026-11-16T23:19:06Z"
+    "itemCount": 11,
+    "newest": "2026-11-30T16:07:28Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "8192a85a0d26",
+   "source": "carolinapublicpress",
+   "title": "Drawing a better map. Can NC lawmakers agree on redistricting reform?",
+   "url": "https://carolinapublicpress.org/83178/drawing-a-better-map-can-nc-lawmakers-agree-on-redistricting-reform/",
+   "published": "2026-11-30T16:07:28Z",
+   "summary": "The Democratic NC House and GOP NC Senate will have to work together to get things done. It may be the best time for redistricting reform. Drawing a better map. Can NC lawmakers agree on redistricting reform? is a story from Carolina Public Press , an award-winning independent…"
+  },
   {
    "id": "4532e7fa6ccd",
    "source": "wfae",
