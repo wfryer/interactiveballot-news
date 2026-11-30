@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:32:09Z",
+ "generatedAt": "2026-11-30T19:47:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-11-26T11:00:14Z"
+    "newest": "2026-11-30T19:29:03Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "da81736c03b9",
+   "source": "ncnewsline",
+   "title": "North Carolina’s gas tax suspension ends, driving prices higher for motorists",
+   "url": "https://ncnewsline.com/2026/11/30/north-carolinas-gas-tax-suspension-ends-driving-prices-higher-for-motorists/",
+   "published": "2026-11-30T19:29:03Z",
+   "summary": "North Carolina motorists will feel a little more pain at the pump the next time they fill their tank. The state’s 41-cent per gallon gas tax returns on Tuesday, Dec. 1. In a special session in early October, North Carolina legislators scrambled to pass legislation pausing the…"
+  },
   {
    "id": "3fbc8b5ab9d1",
    "source": "cardinalpine",
@@ -1213,14 +1221,6 @@
    "url": "https://www.wfae.org/politics/2026-11-05/nc-voters-went-blue-but-they-gave-the-gop-3-big-wins",
    "published": "2026-11-05T16:16:11Z",
    "summary": "Even as Democrats gained ground, voters approved constitutional amendments limiting taxes and strengthening voter ID requirements. Here’s what changed."
-  },
-  {
-   "id": "a307a7e29c05",
-   "source": "ncnewsline",
-   "title": "NC Democrats will have more power next year, but must first face a GOP-controlled lame duck session",
-   "url": "https://ncnewsline.com/2026/11/05/nc-democrats-will-have-more-power-next-year-but-must-first-face-a-gop-controlled-lame-duck-session/",
-   "published": "2026-11-05T14:14:06Z",
-   "summary": "Next year, North Carolina Democrats will have more political power than they’ve had since 2010, with a commanding majority in the House and the governorship. As anticipated, Rep. Robert Reives, D-Chatham, who has led the House Democrats since 2021, announced he would seek the…"
   },
   {
    "id": "4ead354380c4",
