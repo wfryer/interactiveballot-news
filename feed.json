@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T06:32:08Z",
+ "generatedAt": "2026-11-30T14:02:18Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -90,7 +90,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-11-24T23:08:07Z"
+    "newest": "2026-11-30T14:00:00Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "121b3ba9f1d4",
+   "source": "wunc",
+   "title": "Next year's NC legislature will have a record number of women",
+   "url": "https://www.wunc.org/politics/2026-11-30/nc-legislature-record-number-of-women",
+   "published": "2026-11-30T14:00:00Z",
+   "summary": "The 2027 legislature will have 60 women in the House and Senate, up from 52 this year. The legislature also will have more Black lawmakers next year due to the midterm election results."
+  },
   {
    "id": "3ec5d0ddef0f",
    "source": "ncnewsline",
@@ -1763,14 +1771,6 @@
    "published": "2026-11-03T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "61b2ef0bb769",
-   "source": "wunc",
-   "title": "Who's ahead in fundraising as midterm campaigns wrap up?",
-   "url": "https://www.wunc.org/politics/2026-11-02/nc-republican-democrat-fundraising-north-carolina-midterm-campaigns",
-   "published": "2026-11-02T21:20:53Z",
-   "summary": "The N.C. Democratic and Republican parties are reporting similar overall fundraising totals for state-level races this year, but there are big differences in how the money is being allocated for individual races."
   },
   {
    "id": "b5ffbf29994d",
