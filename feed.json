@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:17:10Z",
+ "generatedAt": "2026-12-01T21:32:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-11-30T19:29:03Z"
+    "newest": "2026-12-01T21:00:26Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "efa37b4dfa96",
+   "source": "ncnewsline",
+   "title": "NC Democratic leaders say lawmakers should end 2026 session now",
+   "url": "https://ncnewsline.com/2026/12/01/nc-democratic-leaders-say-lawmakers-should-end-2026-session-now/",
+   "published": "2026-12-01T21:00:26Z",
+   "summary": "Republican lawmakers, who currently hold a majority in both chambers, have tentatively scheduled three weeks for a lame-duck session through Dec. 18."
+  },
   {
    "id": "4c390daf5f06",
    "source": "ncsbe",
@@ -1198,14 +1206,6 @@
    "url": "https://cardinalpine.com/news/roy-coopers-us-senate-victory/",
    "published": "2026-11-05T20:57:00Z",
    "summary": "US Sen.-elect Roy Cooper received 1.728 million early votes, enough to win even if he hadn't received a single vote on Election Day. The post How impressive was Roy Cooper’s US Senate victory? appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "5aa33ecbc3ee",
-   "source": "ncnewsline",
-   "title": "Unlikely political newcomer unseats NC powerhouse despite big challenges",
-   "url": "https://ncnewsline.com/2026/11/05/unlikely-political-newcomer-unseats-nc-powerhouse-despite-big-challenges/",
-   "published": "2026-11-05T20:54:47Z",
-   "summary": "LaKesha Womack is anything but a textbook political candidate. She had never run for office before, had very little funding or outside support, and had even been unhoused at one point. She also has an outstanding felony charge that could theoretically leave her unable to vote in…"
   },
   {
    "id": "434eaed6a12c",
