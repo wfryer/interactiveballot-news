@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:32:09Z",
+ "generatedAt": "2026-12-01T22:32:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-01T21:00:26Z"
+    "newest": "2026-12-01T22:30:58Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "e8c289f04637",
+   "source": "ncnewsline",
+   "title": "North Carolina governor favors ABC model for cannabis legalization",
+   "url": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
+   "published": "2026-12-01T22:30:58Z",
+   "summary": "The North Carolina Advisory Council on Cannabis will hold its final meeting of the year Dec. 15 to vote on a series of recommendations for possible cannabis legalization. It’ll be up to state lawmakers next year to decide whether to pursue the idea. On Tuesday, Gov. Josh Stein…"
+  },
   {
    "id": "efa37b4dfa96",
    "source": "ncnewsline",
@@ -1166,14 +1174,6 @@
    "url": "https://ncnewsline.com/2026/11/06/ncs-new-constitutional-amendments-pose-financial-dilemmas-for-state-local-lawmakers/",
    "published": "2026-11-06T11:01:04Z",
    "summary": "North Carolina voters who delivered a blue wave for Democrats Tuesday also overwhelmingly approved two constitutional amendments that will impact taxes for years to come. The first amendment, approved by 62% of voters, caps state income tax rates for individuals and corporations…"
-  },
-  {
-   "id": "674f633b5a9d",
-   "source": "ncnewsline",
-   "title": "North Carolina school facility funding needs climb 37% to nearly $18 billion",
-   "url": "https://ncnewsline.com/2026/11/05/north-carolina-school-facility-funding-needs-climb-37-to-nearly-18-billion/",
-   "published": "2026-11-06T00:00:50Z",
-   "summary": "North Carolina is seeing a steep jump in what it needs to spend on its public school facilities, according to a new report by the state Department of Public Instruction. A newly passed constitutional amendment could make that more difficult. The 2025–26 statewide facility needs…"
   },
   {
    "id": "79405338236a",
