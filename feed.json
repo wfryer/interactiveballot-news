@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:32:19Z",
+ "generatedAt": "2026-12-02T14:32:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,8 +59,8 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 11,
-    "newest": "2026-11-30T16:07:28Z"
+    "itemCount": 12,
+    "newest": "2026-12-02T14:25:45Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "7ac44883590a",
+   "source": "carolinapublicpress",
+   "title": "Deciding the fate of 2 NC towns. The end for Rowland, no decision yet on Ronda.",
+   "url": "https://carolinapublicpress.org/83215/deciding-the-fate-of-2-nc-towns-the-end-for-rowland-no-decision-yet-on-ronda/",
+   "published": "2026-12-02T14:25:45Z",
+   "summary": "Despite both being candidates for dissolution, the Local Government Commission found key differences in Rowland and Ronda. Deciding the fate of 2 NC towns. The end for Rowland, no decision yet on Ronda. is a story from Carolina Public Press , an award-winning independent…"
+  },
   {
    "id": "8fccc45f0af2",
    "source": "ncnewsline",
