@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T14:32:09Z",
+ "generatedAt": "2026-12-02T18:47:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -105,7 +105,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-11-25T23:00:00Z"
+    "newest": "2026-12-02T18:44:05Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "333e6b2134d7",
+   "source": "carolinajournal",
+   "title": "Left-wing group sues US Justice Department for records tied to Bishop",
+   "url": "https://www.carolinajournal.com/left-wing-group-sues-us-justice-department-for-records-tied-to-bishop/",
+   "published": "2026-12-02T18:44:05Z",
+   "summary": "The left-of-center Southern Coalition for Social Justice is suing the US Justice Department in a North Carolina federal court. SCSJ is seeking records related to US Attorney Dan Bishop’s election integrity actions. The post Left-wing group sues US Justice Department for records…"
+  },
   {
    "id": "7ac44883590a",
    "source": "carolinapublicpress",
@@ -1953,14 +1961,6 @@
    "published": "2026-10-27T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "d263800fe642",
-   "source": "carolinajournal",
-   "title": "CJ Poll: Cooper leads Whatley by 10 as Republicans return to Whatley",
-   "url": "https://www.carolinajournal.com/cj-poll-cooper-leads-whatley-by-10-as-republicans-return-to-whatley/",
-   "published": "2026-10-22T16:56:12Z",
-   "summary": "Roy Cooper leads Michael Whatley 49% to 39% in the new Carolina Journal poll, down from a 15-point lead in September. Whatley’s gain came from Republicans returning from undecided, while Democrats lost ground on both tax amendments. The post CJ Poll: Cooper leads Whatley by 10…"
   },
   {
    "id": "775edea7d44a",
