@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T02:32:09Z",
+ "generatedAt": "2026-12-02T11:32:19Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-01T22:30:58Z"
+    "newest": "2026-12-02T11:00:58Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "8fccc45f0af2",
+   "source": "ncnewsline",
+   "title": "Commentary: Voters want watchdogs, not lapdogs",
+   "url": "https://ncnewsline.com/2026/12/02/voters-want-watchdogs-not-lapdogs/",
+   "published": "2026-12-02T11:00:58Z",
+   "summary": "Voters just sent their clearest message about corruption since Watergate: they are tired of oversight lapdogs. It’s not clear Republicans got the memo. As North Carolinians swept Democrats into power, corruption topped the list of issues motivating voters, with strong majorities…"
+  },
   {
    "id": "e8c289f04637",
    "source": "ncnewsline",
@@ -1166,14 +1174,6 @@
    "url": "https://www.wfae.org/politics/2026-11-06/tillis-calls-for-trump-to-remove-hegseth-before-leaving-senate",
    "published": "2026-11-06T14:29:34Z",
    "summary": "Former Gov. Roy Cooper defeated Michael Whatley in North Carolina’s U.S. Senate race, but Republican Sen. Thom Tillis will continue serving until January.Tillis has been critical of Defense Secretary Pete Hegseth. In an interview with CNN the day after the election, Tillis said…"
-  },
-  {
-   "id": "ae28f8dd0db9",
-   "source": "ncnewsline",
-   "title": "NC’s new constitutional amendments pose financial dilemmas for state, local lawmakers",
-   "url": "https://ncnewsline.com/2026/11/06/ncs-new-constitutional-amendments-pose-financial-dilemmas-for-state-local-lawmakers/",
-   "published": "2026-11-06T11:01:04Z",
-   "summary": "North Carolina voters who delivered a blue wave for Democrats Tuesday also overwhelmingly approved two constitutional amendments that will impact taxes for years to come. The first amendment, approved by 62% of voters, caps state income tax rates for individuals and corporations…"
   },
   {
    "id": "79405338236a",
