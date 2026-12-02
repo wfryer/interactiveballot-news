@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T18:47:10Z",
+ "generatedAt": "2026-12-02T22:47:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-02T11:00:58Z"
+    "newest": "2026-12-02T22:08:55Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "6e280e501c97",
+   "source": "ncnewsline",
+   "title": "Todd Johnson chosen by Republicans to succeed Phil Berger as NC Senate leader",
+   "url": "https://ncnewsline.com/2026/12/02/todd-johnson-chosen-by-republicans-to-succeed-phil-berger-as-nc-senate-leader/",
+   "published": "2026-12-02T22:08:55Z",
+   "summary": "North Carolina Senate Republicans have chosen Sen. Todd Johnson from Union County to succeed Senate Leader Phil Berger, making him the first new Senate Republican leader since 2004. The Republican caucus announced Wednesday that its members selected Johnson to serve as Senate…"
+  },
   {
    "id": "333e6b2134d7",
    "source": "carolinajournal",
@@ -1150,14 +1158,6 @@
    "url": "https://carolinapublicpress.org/82982/after-election-deluge-making-sense-of-the-altered-political-landscape-in-nc/",
    "published": "2026-11-06T17:34:31Z",
    "summary": "Massive wins across North Carolina for Democrats and losses for Republicans in 2026 election have multiple causes, complex implications. After the deluge. Making sense of the altered political landscape in NC. is a story from Carolina Public Press , an award-winning independent…"
-  },
-  {
-   "id": "dac826cfd55f",
-   "source": "ncnewsline",
-   "title": "Commentary: Dear Democrats: Make civility great again. Please.",
-   "url": "https://ncnewsline.com/2026/11/06/dear-democrats-make-civility-great-again-please/",
-   "published": "2026-11-06T16:52:59Z",
-   "summary": "I’m a Gen Xer. We were brought up on Sesame Street and Mr. Rogers, in a world that taught us that no matter what our differences, we had a basic responsibility to be decent and civil and fair to other people. Kind, even. Certainly not ugly or mean. I’ve always thought of that as…"
   },
   {
    "id": "de9995302c70",
