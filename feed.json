@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T04:47:12Z",
+ "generatedAt": "2026-12-03T12:02:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -13,7 +13,7 @@
    "about": "https://www.ncsbe.gov/about",
    "status": {
     "state": "ok",
-    "itemCount": 19,
+    "itemCount": 18,
     "newest": "2026-12-01T12:00:00Z"
    }
   },
@@ -1959,15 +1959,6 @@
    "title": "Reporter's Primer: 2026 General Election in NC",
    "url": "https://www.ncsbe.gov/news/press-releases/2026/10/27/reporters-primer-2026-general-election-nc",
    "published": "2026-10-27T12:00:00Z",
-   "summary": "",
-   "dateOnly": true
-  },
-  {
-   "id": "775edea7d44a",
-   "source": "ncsbe",
-   "title": "Encounter an Issue While Voting? Tell an Election Official",
-   "url": "https://www.ncsbe.gov/news/press-releases/2026/10/19/encounter-issue-while-voting-tell-election-official",
-   "published": "2026-10-19T12:00:00Z",
    "summary": "",
    "dateOnly": true
   }
