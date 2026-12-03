@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T18:32:09Z",
+ "generatedAt": "2026-12-03T19:17:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-02T22:08:55Z"
+    "newest": "2026-12-03T19:00:05Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "49e8e99d50c8",
+   "source": "ncnewsline",
+   "title": "Deciding the fate of 2 NC towns. The end for Rowland, no decision yet on Ronda.",
+   "url": "https://ncnewsline.com/2026/12/03/deciding-the-fate-of-2-nc-towns-the-end-for-rowland-no-decision-yet-on-ronda/",
+   "published": "2026-12-03T19:00:05Z",
+   "summary": "One North Carolina town is headed for dissolution, while another’s fate is yet to be determined, the Local Government Commission decided Tuesday. The LGC voted to begin the dissolution process in the town of Rowland after further evaluation of the Robeson County town’s finances…"
+  },
   {
    "id": "6e280e501c97",
    "source": "ncnewsline",
@@ -1142,14 +1150,6 @@
    "url": "https://www.carolinajournal.com/nc-elections-director-cautions-staff-after-senate-district-24-comments/",
    "published": "2026-11-06T21:35:11Z",
    "summary": "The State Board of Elections' executive director cautioned local elections officials Friday against commenting on election outcomes. Sam Hayes issued a statement responding to a WRAL report about the vote count in this week's state Senate District 24 election. The post NC…"
-  },
-  {
-   "id": "a2695951cd34",
-   "source": "ncnewsline",
-   "title": "A new documentary looks not-too-far back at NC college student voting this election",
-   "url": "https://ncnewsline.com/2026/11/06/a-new-documentary-looks-not-too-far-back-at-nc-college-student-voting-this-election/",
-   "published": "2026-11-06T19:42:11Z",
-   "summary": "Some ballots haven’t even been counted yet, but a documentary about the 2026 election from the perspective of North Carolina college students fighting for campus early voting sites has already had its debut. “Where Do I Vote Again?” screened Thursday night at The Rialto in…"
   },
   {
    "id": "cd182200a45f",
