@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:17:10Z",
+ "generatedAt": "2026-12-03T20:32:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-11-30T14:00:00Z"
+    "newest": "2026-12-03T20:26:45Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "25b0abde509a",
+   "source": "wfae",
+   "title": "Vilma Leake absent from final county commission meeting as colleagues pay tribute",
+   "url": "https://www.wfae.org/politics/2026-12-03/vilma-leake-absent-from-final-county-commission-meeting-as-colleagues-pay-tribute",
+   "published": "2026-12-03T20:26:45Z",
+   "summary": "After nearly three decades in elected office, longtime Mecklenburg County commissioner Vilma Leake was absent from her final meeting Tuesday."
+  },
   {
    "id": "49e8e99d50c8",
    "source": "ncnewsline",
@@ -1617,14 +1625,6 @@
    "url": "https://www.carolinajournal.com/nc-voters-approve-photo-id-tax-amendments/",
    "published": "2026-11-04T03:59:37Z",
    "summary": "NC voters approved all three constitutional amendments on the ballot Tuesday, according to unofficial results from the NC State Board of Elections. The post NC voters approve photo ID, tax amendments appeared first on Carolina Journal ."
-  },
-  {
-   "id": "fcf1971d512b",
-   "source": "wfae",
-   "title": "Anita Earls reelected to state Supreme Court",
-   "url": "https://www.wfae.org/2026-11-03/anita-earls-reelected-to-state-supreme-court",
-   "published": "2026-11-04T03:57:24Z",
-   "summary": "Anita Earls, a former civil rights attorney who founded the Southern Coalition for Social Justice, beat Republican challenger Sarah Stevens, a former State Representative."
   },
   {
    "id": "298fefca6582",
