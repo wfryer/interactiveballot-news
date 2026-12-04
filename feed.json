@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:47:10Z",
+ "generatedAt": "2026-12-04T15:32:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,8 +59,8 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 12,
-    "newest": "2026-12-02T14:25:45Z"
+    "itemCount": 13,
+    "newest": "2026-12-04T15:31:09Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "7021484497bd",
+   "source": "carolinapublicpress",
+   "title": "NC politics is flipping local. Election shifted control of multiple counties.",
+   "url": "https://carolinapublicpress.org/83255/nc-politics-is-flipping-local-election-shifted-commissioners-control-of-multiple-counties/",
+   "published": "2026-12-04T15:31:09Z",
+   "summary": "Political change in North Carolina in 2026 elections included enough commissioners race flips to put new parties in charge in many counties. NC politics is flipping local. Election shifted control of multiple counties. is a story from Carolina Public Press , an award-winning…"
+  },
   {
    "id": "25b0abde509a",
    "source": "wfae",
