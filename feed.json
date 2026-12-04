@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T15:32:09Z",
+ "generatedAt": "2026-12-04T19:32:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-03T19:00:05Z"
+    "newest": "2026-12-04T19:16:08Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "74e3ca78872e",
+   "source": "ncnewsline",
+   "title": "Cumberland elections board member censured over a personnel disclosure the employee wanted public",
+   "url": "https://ncnewsline.com/2026/12/04/cumberland-elections-board-member-censured-over-a-personnel-disclosure-the-employee-wanted-public/",
+   "published": "2026-12-04T19:16:08Z",
+   "summary": "The state Board of Elections voted along party lines to censure a Cumberland County elections board member for publicly disclosing personnel information that the former elections director wanted her to disseminate. The three Republicans on the state board voted Friday to censure…"
+  },
   {
    "id": "7021484497bd",
    "source": "carolinapublicpress",
@@ -1150,14 +1158,6 @@
    "url": "https://ncnewsline.com/2026/11/08/you-can-still-affect-who-wins-a-close-election-in-nc/",
    "published": "2026-11-08T15:56:07Z",
    "summary": "I hope this column will rescue the ballot of someone you know from being discarded. You can help. The 2026 election has not ended. There are 61 counties in North Carolina where voters with ballots in limbo could decide who wins or loses. The close contests include three…"
-  },
-  {
-   "id": "7461a0a94845",
-   "source": "ncnewsline",
-   "title": "A pro-ICE sheriff, once investigated for racist slurs, is ousted in North Carolina",
-   "url": "https://ncnewsline.com/2026/11/07/a-pro-ice-sheriff-once-investigated-for-racist-slurs-is-ousted-in-north-carolina/",
-   "published": "2026-11-07T11:00:32Z",
-   "summary": "This story originally appeared in Bolts and is republished with permission. On Tuesday, a Black pastor who campaigned against racial profiling and eliminating the “good ol’ boy system” of policing ousted six-term North Carolina Sheriff Terry Johnson, an Alamance County…"
   },
   {
    "id": "09043463008d",
