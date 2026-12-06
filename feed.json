@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:32:08Z",
+ "generatedAt": "2026-12-06T11:47:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -29,8 +29,8 @@
    "about": "https://www.commoncause.org/north-carolina/about-us/",
    "status": {
     "state": "ok",
-    "itemCount": 0,
-    "newest": null
+    "itemCount": 1,
+    "newest": "2026-12-06T11:47:08Z"
    }
   },
   {
@@ -224,6 +224,15 @@
   }
  ],
  "items": [
+  {
+   "id": "e062b70a5b33",
+   "source": "commoncause",
+   "title": "5 Things to Know: Harmful proposed voting rules changes in North Carolina – and what you can do",
+   "url": "https://www.commoncause.org/north-carolina/articles/5-things-to-know-sboe-rules/",
+   "published": "2026-12-06T11:47:08Z",
+   "summary": "",
+   "dateApprox": true
+  },
   {
    "id": "74e3ca78872e",
    "source": "ncnewsline",
