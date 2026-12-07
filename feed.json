@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:47:20Z",
+ "generatedAt": "2026-12-07T22:02:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-07T20:54:52Z"
+    "newest": "2026-12-07T21:31:37Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "0f731a1c4e08",
+   "source": "ncnewsline",
+   "title": "NC elections board chairman steps down",
+   "url": "https://ncnewsline.com/2026/12/07/nc-elections-board-chairman-steps-down/",
+   "published": "2026-12-07T21:31:37Z",
+   "summary": "North Carolina Auditor Dave Boliek announced Monday that State Board of Elections Chairman Francis De Luca is resigning, effective immediately. De Luca was appointed to the board by Boliek in 2025, after state lawmakers transferred appointment authority over the board from…"
+  },
   {
    "id": "8cf7d88fc107",
    "source": "ncnewsline",
@@ -1142,14 +1150,6 @@
    "url": "https://www.wfae.org/politics/2026-11-09/sen-tillis-would-push-for-an-independent-authority-to-oversee-clt-if-city-doesnt-approve-lease",
    "published": "2026-11-09T12:34:43Z",
    "summary": "Charlotte City Council is expected to vote Monday on a new 10-year airline use and lease agreement for Charlotte Douglas International Airport that would support more than $20 billion in airport improvements and development."
-  },
-  {
-   "id": "22cb5f88a891",
-   "source": "ncnewsline",
-   "title": "Commentary: The vote is mightier than the map …",
-   "url": "https://ncnewsline.com/2026/11/09/the-vote-is-mightier-than-the-map/",
-   "published": "2026-11-09T11:00:15Z",
-   "summary": ""
   },
   {
    "id": "66771f365b67",
