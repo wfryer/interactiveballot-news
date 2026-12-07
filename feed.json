@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T18:17:08Z",
+ "generatedAt": "2026-12-07T21:02:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-04T19:16:08Z"
+    "newest": "2026-12-07T20:54:52Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "8cf7d88fc107",
+   "source": "ncnewsline",
+   "title": "Next NC Senate leader talks about dealing with Democrats while sticking to conservative principles",
+   "url": "https://ncnewsline.com/2026/12/07/next-nc-senate-leader-talks-about-dealing-with-democrats-while-sticking-to-conservative-principles/",
+   "published": "2026-12-07T20:54:52Z",
+   "summary": "Republican Todd Johnson of Union County is expected to become leader of the N.C. Senate in January, taking the reins from Sen. Phil Berger, who has held the position since 2011. Unlike Berger, who was Senate minority leader before Republicans took control of the chamber, Johnson…"
+  },
   {
    "id": "10141800a631",
    "source": "wunc",
@@ -1158,14 +1166,6 @@
    "url": "https://www.wunc.org/politics/2026-11-09/congress-is-coming-back-to-washington-heres-what-to-expect",
    "published": "2026-11-09T10:00:00Z",
    "summary": "Lawmakers are coming back to Washington this week after the midterm elections. Republicans plan to finish work on several outstanding issues before Democrats take control of Congress in January."
-  },
-  {
-   "id": "424d302260cd",
-   "source": "ncnewsline",
-   "title": "Commentary: You can still affect who wins a close election in NC",
-   "url": "https://ncnewsline.com/2026/11/08/you-can-still-affect-who-wins-a-close-election-in-nc/",
-   "published": "2026-11-08T15:56:07Z",
-   "summary": "I hope this column will rescue the ballot of someone you know from being discarded. You can help. The 2026 election has not ended. There are 61 counties in North Carolina where voters with ballots in limbo could decide who wins or loses. The close contests include three…"
   },
   {
    "id": "09043463008d",
