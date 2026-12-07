@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:02:07Z",
+ "generatedAt": "2026-12-07T18:17:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -90,7 +90,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-11-30T14:00:00Z"
+    "newest": "2026-12-07T18:07:24Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "10141800a631",
+   "source": "wunc",
+   "title": "How two Republican NC legislators won close races amid a blue wave",
+   "url": "https://www.wunc.org/politics/2026-12-07/two-republican-nc-legislators-close-races-blue-wave",
+   "published": "2026-12-07T18:07:24Z",
+   "summary": "Last month’s election booted out Republican incumbents up and down the ballot, but a few managed to reel in more votes than other GOP candidates in their districts and narrowly hold onto their seats."
+  },
   {
    "id": "74e3ca78872e",
    "source": "ncnewsline",
@@ -1785,14 +1793,6 @@
    "url": "https://www.carolinajournal.com/nc-libertarian-posts-ballot-selfie-while-awaiting-4th-circuit-ruling/",
    "published": "2026-11-03T15:39:25Z",
    "summary": "The Libertarian voter challenging North Carolina’s ban on “ballot selfies” posted a photo of her completed ballot on social media Tuesday morning. Susan Hogarth posted the photo while she awaits a federal Appeals Court ruling in her ongoing legal challenge. The post NC…"
-  },
-  {
-   "id": "ea83001ebf91",
-   "source": "wunc",
-   "title": "Election Day: Your guide to voting and how to track results",
-   "url": "https://www.wunc.org/politics/2026-11-03/election-day-2026-midterms-cooper-whatley-senate-congress-legislature-bond-constitutional-amendment",
-   "published": "2026-11-03T14:18:24Z",
-   "summary": "The 2026 Midterms are here. WUNC News has you covered with last minute voting guides and how to track results as they come in tonight."
   },
   {
    "id": "aa1cba0dab90",
