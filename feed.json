@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:02:09Z",
+ "generatedAt": "2026-12-08T00:17:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -28,10 +28,9 @@
    "homepage": "https://www.commoncause.org/north-carolina/",
    "about": "https://www.commoncause.org/north-carolina/about-us/",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 0,
-    "newest": null,
-    "error": "https://www.commoncause.org/north-carolina/updates/: TimeoutError: The read operation timed out"
+    "newest": null
    }
   },
   {
