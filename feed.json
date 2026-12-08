@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:02:08Z",
+ "generatedAt": "2026-12-08T19:32:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-03T20:26:45Z"
+    "newest": "2026-12-08T18:50:32Z"
    }
   },
   {
@@ -229,6 +229,14 @@
    "source": "wunc",
    "title": "Political advisors for leading NC Democrats start new lobbying business",
    "url": "https://www.wunc.org/politics/2026-12-08/political-advisors-leading-nc-democrats-new-lobbying-business",
+   "published": "2026-12-08T18:50:32Z",
+   "summary": "The campaign firm working for Gov. Josh Stein, U.S. Sen.-elect Roy Cooper and other leading Democrats is launching a lobbying firm."
+  },
+  {
+   "id": "a95ad5bb16e9",
+   "source": "wfae",
+   "title": "Political advisors for leading NC Democrats start new lobbying business",
+   "url": "https://www.wfae.org/2026-12-08/political-advisors-leading-nc-democrats-new-lobbying-business",
    "published": "2026-12-08T18:50:32Z",
    "summary": "The campaign firm working for Gov. Josh Stein, U.S. Sen.-elect Roy Cooper and other leading Democrats is launching a lobbying firm."
   },
@@ -1618,14 +1626,6 @@
    "url": "https://www.carolinajournal.com/gop-holds-state-house-district-5-in-northeastern-nc/",
    "published": "2026-11-04T04:46:51Z",
    "summary": "Democratic challenger Sam Davis III defeated two-term Republican incumbent Rep. Bill Ward in NC House District 5, according to unofficial election results from the NCSBE. The post Davis ousts Ward, flips northeastern NC House seat appeared first on Carolina Journal ."
-  },
-  {
-   "id": "48041c5e69af",
-   "source": "wfae",
-   "title": "New members headed to Mecklenburg County commission; DA and sheriff win unopposed",
-   "url": "https://www.wfae.org/politics/2026-11-03/new-members-headed-to-mecklenburg-county-commission-da-and-sheriff-win-unopposed",
-   "published": "2026-11-04T04:43:09Z",
-   "summary": "Mecklenburg County will once again have an all-Democratic county commission, with nearly all races in Tuesday's election unopposed and three new members coming to the board. Mecklenburg County Sheriff Garry McFadden and District Attorney Spencer Merriweather, also Democrats…"
   },
   {
    "id": "10e8f3f7383f",
