@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:47:18Z",
+ "generatedAt": "2026-12-08T19:02:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -90,7 +90,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-07T18:07:24Z"
+    "newest": "2026-12-08T18:50:32Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "e22a285591e9",
+   "source": "wunc",
+   "title": "Political advisors for leading NC Democrats start new lobbying business",
+   "url": "https://www.wunc.org/politics/2026-12-08/political-advisors-leading-nc-democrats-new-lobbying-business",
+   "published": "2026-12-08T18:50:32Z",
+   "summary": "The campaign firm working for Gov. Josh Stein, U.S. Sen.-elect Roy Cooper and other leading Democrats is launching a lobbying firm."
+  },
   {
    "id": "abb2a984d155",
    "source": "ncsbe",
@@ -1794,14 +1802,6 @@
    "url": "https://cardinalpine.com/news/elections/roy-cooper-michael-whatley-north-carolina/",
    "published": "2026-11-03T17:59:18Z",
    "summary": "Roy Cooper's North Carolina race is one of Democrats’ best chances to flip a Republican-held seat as they try to win back control of the chamber. The post Roy Cooper looks to flip North Carolina Senate seat by defeating Republican Michael Whatley appeared first on Cardinal &…"
-  },
-  {
-   "id": "c1b0c024bb7e",
-   "source": "wunc",
-   "title": "Federal election monitors present in three NC counties",
-   "url": "https://www.wunc.org/2026-11-03/federal-election-monitors-present-in-three-nc-counties",
-   "published": "2026-11-03T17:31:10Z",
-   "summary": "Federal election monitors are present in Alamance, Wake and Mecklenburg counties today. State election officials say their presence is routine and shouldn't alarm voters."
   },
   {
    "id": "37d0d6ad59c5",
