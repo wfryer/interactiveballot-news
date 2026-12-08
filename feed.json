@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:17:07Z",
+ "generatedAt": "2026-12-08T02:02:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -105,7 +105,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-02T18:44:05Z"
+    "newest": "2026-12-08T01:48:19Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "89f2016bd683",
+   "source": "carolinajournal",
+   "title": "Poll: Share of NC Republicans who back Trump over party falls to 36%",
+   "url": "https://www.carolinajournal.com/poll-share-of-nc-republicans-who-back-trump-over-party-falls-to-36/",
+   "published": "2026-12-08T01:48:19Z",
+   "summary": "Just 36% of North Carolina Republicans say they support President Trump more than the Republican Party, down from 54% a year ago, a new Catawba College-YouGov survey finds. The poll also found 74% of North Carolinians are confident in the state's elections. The post Poll: Share…"
+  },
   {
    "id": "0f731a1c4e08",
    "source": "ncnewsline",
@@ -1935,14 +1943,6 @@
    "url": "https://www.carolinajournal.com/fact-check-ad-targeting-echevarria-omits-customer-savings-requirement/",
    "published": "2026-10-29T17:19:36Z",
    "summary": "An attack ad cites Echevarria's support for SB 266, but the law includes regulatory conditions on early financing charges and canceled projects. The post Fact check: Ad targeting Echevarria omits customer-savings requirement appeared first on Carolina Journal ."
-  },
-  {
-   "id": "39d8ea82a08c",
-   "source": "carolinajournal",
-   "title": "Voter ID, tax cap amendments from 2018 face NC Appeals Court hearing",
-   "url": "https://www.carolinajournal.com/voter-id-tax-cap-amendments-from-2018-face-nc-appeals-court-hearing/",
-   "published": "2026-10-28T22:32:28Z",
-   "summary": "The North Carolina Court of Appeals is tackling a seven-year-old legal battle over state constitutional amendments voters approved in 2018 to lower the state income tax cap and require photo identification for in-person voters. The post Voter ID, tax cap amendments from 2018…"
   },
   {
    "id": "97b5c4c4db58",
