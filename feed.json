@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T09:32:09Z",
+ "generatedAt": "2026-12-09T15:32:19Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-08T18:50:32Z"
+    "newest": "2026-12-09T15:27:09Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "4f79f4963c49",
+   "source": "wfae",
+   "title": "State Board of Elections chairman resigns; Mecklenburg official appointed to vacant seat",
+   "url": "https://www.wfae.org/politics/2026-12-09/state-board-of-elections-chairman-resigns-mecklenburg-official-appointed-to-vacant-seat",
+   "published": "2026-12-09T15:27:09Z",
+   "summary": "North Carolina State Board of Elections Chairman Francis De Luca has resigned after leading the board since May 2025.State Auditor Dave Boliek is appointing Michael Peretz, chairman of the Mecklenburg County Board of Elections, to fill the vacancy.Peretz is a Republican and a…"
+  },
   {
    "id": "e22a285591e9",
    "source": "wunc",
@@ -1578,14 +1586,6 @@
    "url": "https://www.wfae.org/politics/2026-11-04/these-9-candidates-for-governor-just-made-history",
    "published": "2026-11-04T10:00:00Z",
    "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
-  },
-  {
-   "id": "a458dfb41087",
-   "source": "wfae",
-   "title": "Republicans tried to gerrymander their way out of big congressional losses. It didn't work",
-   "url": "https://www.wfae.org/united-states-world/2026-11-04/republicans-tried-to-gerrymander-their-way-out-of-big-congressional-losses-it-didnt-work",
-   "published": "2026-11-04T07:23:28Z",
-   "summary": "Among the sweeping victories by Democrats on Tuesday were wins in several congressional districts that Republicans had redrawn explicitly to boost their party ahead of the midterms."
   },
   {
    "id": "ddcd1f7d3d91",
