@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:17:08Z",
+ "generatedAt": "2026-12-10T15:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,8 +119,8 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 25,
-    "newest": "2026-11-30T16:23:55Z"
+    "itemCount": 26,
+    "newest": "2026-12-10T15:14:44Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "5553faf15dcf",
+   "source": "cardinalpine",
+   "title": "Asheville’s new district attorney faces state censure. Here’s why",
+   "url": "https://cardinalpine.com/local/asheville-new-district-attorney-nc-censure/",
+   "published": "2026-12-10T15:14:44Z",
+   "summary": "The new district attorney in Asheville, Martin Moore, was sued by a former client who accused him of negligence and legal malpractice. The post Asheville’s new district attorney faces state censure. Here’s why appeared first on Cardinal & Pine ."
+  },
   {
    "id": "80c65dcdaeef",
    "source": "ncnewsline",
