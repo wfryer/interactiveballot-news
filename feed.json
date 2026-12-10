@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:47:09Z",
+ "generatedAt": "2026-12-10T21:02:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -105,7 +105,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-08T01:48:19Z"
+    "newest": "2026-12-10T21:00:34Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "d0450ea71471",
+   "source": "carolinajournal",
+   "title": "Eggers succeeds De Luca as NC elections board chair",
+   "url": "https://www.carolinajournal.com/eggers-succeeds-de-luca-as-nc-elections-board-chair/",
+   "published": "2026-12-10T21:00:34Z",
+   "summary": "Stacy “Four” Eggers IV was unanimously elected as the new chair of the North Carolina State Board of Elections (NCSBE) at a meeting on Thursday. The post Eggers succeeds De Luca as NC elections board chair appeared first on Carolina Journal ."
+  },
   {
    "id": "a3be5c0fa060",
    "source": "ncnewsline",
@@ -1969,14 +1977,6 @@
    "url": "https://cardinalpine.com/news/money-jobs/heres-why-toilet-paper-lumber-and-other-necessities-may-cost-more-in-north-carolina/",
    "published": "2026-10-29T17:39:55Z",
    "summary": "The key to the rising costs in certain North Carolina sectors is President Trump's growing trade war with Canada. The post Here’s why toilet paper, lumber and other necessities may cost more in North Carolina appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "e6cf170fd9f3",
-   "source": "carolinajournal",
-   "title": "Fact check: Ad targeting Echevarria omits customer-savings requirement",
-   "url": "https://www.carolinajournal.com/fact-check-ad-targeting-echevarria-omits-customer-savings-requirement/",
-   "published": "2026-10-29T17:19:36Z",
-   "summary": "An attack ad cites Echevarria's support for SB 266, but the law includes regulatory conditions on early financing charges and canceled projects. The post Fact check: Ad targeting Echevarria omits customer-savings requirement appeared first on Carolina Journal ."
   },
   {
    "id": "97b5c4c4db58",
