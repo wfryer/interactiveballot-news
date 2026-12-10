@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:17:10Z",
+ "generatedAt": "2026-12-10T18:47:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-09T21:01:30Z"
+    "newest": "2026-12-10T18:11:17Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "a3be5c0fa060",
+   "source": "ncnewsline",
+   "title": "New NC Board of Elections chairman chosen",
+   "url": "https://ncnewsline.com/2026/12/10/new-nc-board-of-elections-chairman-chosen/",
+   "published": "2026-12-10T18:11:17Z",
+   "summary": "Stacy “Four” Eggers IV was elevated to chairman of the state Board of Elections by a unanimous vote Thursday. Eggers, a Republican, has been on the board since 2018. He succeeds former Chair Francis De Luca, who resigned Monday. Eggers is a lawyer and former member of the…"
+  },
   {
    "id": "0dc5d35dbc33",
    "source": "cardinalpine",
@@ -1152,14 +1160,6 @@
    "url": "https://www.wunc.org/2026-11-10/the-democratic-party-gained-power-across-the-country-in-the-midterms-now-what",
    "published": "2026-11-10T10:00:00Z",
    "summary": "Voters handed Democrats the keys to power across the country and expect them to drive in a different direction. Party leaders are now trying to figure out which way to go."
-  },
-  {
-   "id": "bb8aaeedfb8f",
-   "source": "ncnewsline",
-   "title": "From classroom to Congress, Cyril Jefferson is bringing his public service to Washington",
-   "url": "https://ncnewsline.com/2026/11/09/from-classroom-to-congress-cyril-jefferson-is-bringing-his-public-service-to-washington/",
-   "published": "2026-11-09T23:00:34Z",
-   "summary": "HIGH POINT, N.C. — Before Cyril Jefferson ever considered a career in public office, he worked with students whom he believed deserved better than the circumstances they were born into. As a music teacher, he saw students who were academically gifted, ambitious and supported by…"
   },
   {
    "id": "c9884b12c017",
