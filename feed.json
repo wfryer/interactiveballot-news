@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T15:17:09Z",
+ "generatedAt": "2026-12-10T16:17:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -13,8 +13,8 @@
    "about": "https://www.ncsbe.gov/about",
    "status": {
     "state": "ok",
-    "itemCount": 19,
-    "newest": "2026-12-08T12:00:00Z"
+    "itemCount": 20,
+    "newest": "2026-12-10T12:00:00Z"
    }
   },
   {
@@ -119,8 +119,8 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 26,
-    "newest": "2026-12-10T15:14:44Z"
+    "itemCount": 27,
+    "newest": "2026-12-10T16:16:39Z"
    }
   },
   {
@@ -225,12 +225,29 @@
  ],
  "items": [
   {
+   "id": "0dc5d35dbc33",
+   "source": "cardinalpine",
+   "title": "Lumbee recognition, the filibuster: Here’s what Sen. Thom Tillis talked about in his farewell speech",
+   "url": "https://cardinalpine.com/news/politics/thom-tillis-farewell-senate-speech/",
+   "published": "2026-12-10T16:16:39Z",
+   "summary": "“Despite all of the challenges that have come before, I firmly believe we are still the greatest and most consequential democracy in all of human history,” Sen. Thom Tillis said. The post Lumbee recognition, the filibuster: Here’s what Sen. Thom Tillis talked about in his…"
+  },
+  {
    "id": "5553faf15dcf",
    "source": "cardinalpine",
    "title": "Asheville’s new district attorney faces state censure. Here’s why",
    "url": "https://cardinalpine.com/local/asheville-new-district-attorney-nc-censure/",
    "published": "2026-12-10T15:14:44Z",
    "summary": "The new district attorney in Asheville, Martin Moore, was sued by a former client who accused him of negligence and legal malpractice. The post Asheville’s new district attorney faces state censure. Here’s why appeared first on Cardinal & Pine ."
+  },
+  {
+   "id": "d9a686cfd442",
+   "source": "ncsbe",
+   "title": "Eggers and Hawkins Elected as Chair and Secretary of State Board",
+   "url": "https://www.ncsbe.gov/news/press-releases/2026/12/10/eggers-and-hawkins-elected-chair-and-secretary-state-board",
+   "published": "2026-12-10T12:00:00Z",
+   "summary": "",
+   "dateOnly": true
   },
   {
    "id": "80c65dcdaeef",
