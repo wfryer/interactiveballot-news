@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:32:11Z",
+ "generatedAt": "2026-12-11T08:47:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -43,10 +43,9 @@
    "description": "Statewide nonprofit news outlet, an affiliate of States Newsroom. It describes itself as nonpartisan and publishes both news reporting and commentary. Only posts that mention elections or voting are shown here. Stories republished from the national States Newsroom wire are left out, so this feed stays focused on North Carolina.",
    "homepage": "https://ncnewsline.com",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-10T18:11:17Z",
-    "error": "https://ncnewsline.com/feed/: HTTPError: HTTP Error 403: Forbidden"
+    "newest": "2026-12-10T18:11:17Z"
    }
   },
   {
@@ -104,10 +103,9 @@
    "description": "Published by the John Locke Foundation, a North Carolina free-market policy organization. Reports on state politics and elections. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.carolinajournal.com",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-10T21:00:34Z",
-    "error": "https://www.carolinajournal.com/category/politics/feed/: HTTPError: HTTP Error 403: Forbidden"
+    "newest": "2026-12-10T21:00:34Z"
    }
   },
   {
