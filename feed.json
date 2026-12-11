@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T14:47:09Z",
+ "generatedAt": "2026-12-11T15:17:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,7 +59,7 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 13,
+    "itemCount": 12,
     "newest": "2026-12-04T15:31:09Z"
    }
   },
@@ -1986,14 +1986,6 @@
    "published": "2026-10-28T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "61bf77be607a",
-   "source": "carolinapublicpress",
-   "title": "Wide district across 3 mountain counties makes for potentially close NC House race",
-   "url": "https://carolinapublicpress.org/82767/wide-district-across-3-mountain-counties-makes-for-potentially-close-nc-house-race/",
-   "published": "2026-10-27T15:07:50Z",
-   "summary": "With passing of incumbent, candidates from Whittier and Brevard, opposite ends of North Carolina House District 119, face off for the seat. Wide district across 3 mountain counties makes for potentially close NC House race is a story from Carolina Public Press , an award-winning…"
   }
  ]
 }
