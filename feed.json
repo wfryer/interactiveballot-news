@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:47:09Z",
+ "generatedAt": "2026-12-11T11:32:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-10T18:11:17Z"
+    "newest": "2026-12-11T11:00:59Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "01ce794453e0",
+   "source": "ncnewsline",
+   "title": "NC county elections chairman went to vote 3 times, reportedly to ‘test the system’",
+   "url": "https://ncnewsline.com/2026/12/11/nc-county-elections-chairman-went-to-vote-3-times-reportedly-to-test-the-system/",
+   "published": "2026-12-11T11:00:59Z",
+   "summary": "County election board members often tour polling sites to see how lines are moving and scope out potential snags. Swain County Board of Elections Chairman John Herrin Sr. took that a step further during early voting in October. He presented himself as a voter and asked for a…"
+  },
   {
    "id": "d0450ea71471",
    "source": "carolinajournal",
@@ -1120,14 +1128,6 @@
    "url": "https://www.wunc.org/2026-11-10/why-did-californias-billionaire-tax-fail-to-surf-the-blue-wave",
    "published": "2026-11-10T11:30:00Z",
    "summary": "Two economists debate what California's vote on Prop 40 means for the wealth tax movement."
-  },
-  {
-   "id": "02aa9fdd4d78",
-   "source": "ncnewsline",
-   "title": "Meet North Carolina’s US House members for the 120th Congress",
-   "url": "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
-   "published": "2026-11-10T11:00:01Z",
-   "summary": "North Carolina appears to be sending 10 Democrats and four Republicans to Washington in January."
   },
   {
    "id": "4038886e87af",
