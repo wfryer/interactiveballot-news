@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:02:17Z",
+ "generatedAt": "2026-12-12T12:02:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -13,7 +13,7 @@
    "about": "https://www.ncsbe.gov/about",
    "status": {
     "state": "ok",
-    "itemCount": 19,
+    "itemCount": 18,
     "newest": "2026-12-10T12:00:00Z"
    }
   },
@@ -1977,15 +1977,6 @@
    "url": "https://cardinalpine.com/news/money-jobs/heres-why-toilet-paper-lumber-and-other-necessities-may-cost-more-in-north-carolina/",
    "published": "2026-10-29T17:39:55Z",
    "summary": "The key to the rising costs in certain North Carolina sectors is President Trump's growing trade war with Canada. The post Here’s why toilet paper, lumber and other necessities may cost more in North Carolina appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "97b5c4c4db58",
-   "source": "ncsbe",
-   "title": "State Board Meeting (Oct. 30, 2026)",
-   "url": "https://www.ncsbe.gov/news/press-releases/2026/10/28/state-board-meeting-oct-30-2026",
-   "published": "2026-10-28T12:00:00Z",
-   "summary": "",
-   "dateOnly": true
   }
  ]
 }
