@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:02:09Z",
+ "generatedAt": "2026-12-13T17:47:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 27,
+    "itemCount": 26,
     "newest": "2026-12-10T16:16:39Z"
    }
   },
@@ -1969,14 +1969,6 @@
    "published": "2026-10-30T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "84cb53ed2f78",
-   "source": "cardinalpine",
-   "title": "Here’s why toilet paper, lumber and other necessities may cost more in North Carolina",
-   "url": "https://cardinalpine.com/news/money-jobs/heres-why-toilet-paper-lumber-and-other-necessities-may-cost-more-in-north-carolina/",
-   "published": "2026-10-29T17:39:55Z",
-   "summary": "The key to the rising costs in certain North Carolina sectors is President Trump's growing trade war with Canada. The post Here’s why toilet paper, lumber and other necessities may cost more in North Carolina appeared first on Cardinal & Pine ."
   }
  ]
 }
