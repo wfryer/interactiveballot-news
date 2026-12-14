@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T15:32:09Z",
+ "generatedAt": "2026-12-14T17:32:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-09T15:27:09Z"
+    "newest": "2026-12-14T17:26:50Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "d4537e5ce4ab",
+   "source": "wfae",
+   "title": "What happens when a North Carolina town is dissolved?",
+   "url": "https://www.wfae.org/politics/2026-12-14/what-happens-when-a-north-carolina-town-is-dissolved",
+   "published": "2026-12-14T17:26:50Z",
+   "summary": "You’ve probably never been to Rowland, North Carolina, a small town of fewer than 1,000 people about 50 miles southwest of Fayetteville, just on this side of the South Carolina line. You may have driven by it on the road from Charlotte to Myrtle Beach. But it won’t be a formal…"
+  },
   {
    "id": "d16aa22efc81",
    "source": "ncnewsline",
@@ -1617,14 +1625,6 @@
    "source": "wfae",
    "title": "These 9 candidates for governor just made history",
    "url": "https://www.wfae.org/united-states-world/2026-11-04/these-9-candidates-for-governor-just-made-history",
-   "published": "2026-11-04T10:00:00Z",
-   "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
-  },
-  {
-   "id": "7d0de101915b",
-   "source": "wfae",
-   "title": "These 9 candidates for governor just made history",
-   "url": "https://www.wfae.org/politics/2026-11-04/these-9-candidates-for-governor-just-made-history",
    "published": "2026-11-04T10:00:00Z",
    "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
   },
