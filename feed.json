@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T05:02:07Z",
+ "generatedAt": "2026-12-14T05:47:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,8 +119,8 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 26,
-    "newest": "2026-12-10T16:16:39Z"
+    "itemCount": 27,
+    "newest": "2026-12-14T05:46:04Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "362dd92ebc4f",
+   "source": "cardinalpine",
+   "title": "Op-Ed: Our ‘loss’ at city hall got more locals to join the fight for housing",
+   "url": "https://cardinalpine.com/opinion/op-ed-affordable-housing/",
+   "published": "2026-12-14T05:46:04Z",
+   "summary": "Losing a fight doesn't mean losing ground. From Greensboro to Broome County, communities are proving that organizing can create change even when the vote doesn't go their way. The post Op-Ed: Our ‘loss’ at city hall got more locals to join the fight for housing appeared first on…"
+  },
   {
    "id": "01ce794453e0",
    "source": "ncnewsline",
