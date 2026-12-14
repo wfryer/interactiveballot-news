@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:32:08Z",
+ "generatedAt": "2026-12-14T11:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-11T11:00:59Z"
+    "newest": "2026-12-14T11:00:15Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "d16aa22efc81",
+   "source": "ncnewsline",
+   "title": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy.",
+   "url": "https://ncnewsline.com/2026/12/14/fema-delays-pushed-these-rural-voters-toward-democrats-but-a-fix-wont-be-easy/",
+   "published": "2026-12-14T11:00:15Z",
+   "summary": "MARSHALL, N.C. — Tourists bustled through shops in this small mountain town in early November, peak leaf-peeping season in western North Carolina. The crowds would have hardly noticed anything but a thriving downtown — if it weren’t for the shuttered historic courthouse severely…"
+  },
   {
    "id": "362dd92ebc4f",
    "source": "cardinalpine",
@@ -1095,14 +1103,6 @@
    "url": "https://ncnewsline.com/2026/11/10/north-carolina-challenges-public-school-students-to-read-10-million-books-in-2027/",
    "published": "2026-11-10T21:07:28Z",
    "summary": "Can North Carolina public school students read 10 million books in one year? State Superintendent Maurice “Mo” Green thinks they can. Green announced the 10 Million Book Challenge on Tuesday, asking the state’s 1.5 million public school students to collectively read 10 million…"
-  },
-  {
-   "id": "9d932f45daba",
-   "source": "ncnewsline",
-   "title": "Likely Speaker-elect Reives signals bipartisan approach as Democrats flip NC House",
-   "url": "https://ncnewsline.com/2026/11/10/likely-speaker-elect-reives-signals-bipartisan-approach-as-democrats-flip-nc-house/",
-   "published": "2026-11-10T19:20:04Z",
-   "summary": "Republicans have controlled both legislative chambers since 2011, often with a veto-proof supermajority."
   },
   {
    "id": "b1745128c336",
