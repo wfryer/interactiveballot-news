@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:32:16Z",
+ "generatedAt": "2026-12-14T22:47:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -103,10 +103,9 @@
    "description": "Published by the John Locke Foundation, a North Carolina free-market policy organization. Reports on state politics and elections. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.carolinajournal.com",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 38,
-    "newest": "2026-12-10T21:00:34Z",
-    "error": "https://www.carolinajournal.com/category/politics/feed/: HTTPError: HTTP Error 415: Unsupported Media Type"
+    "newest": "2026-12-10T21:00:34Z"
    }
   },
   {
@@ -120,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 26,
+    "itemCount": 25,
     "newest": "2026-12-14T05:46:04Z"
    }
   },
@@ -1920,14 +1919,6 @@
    "url": "https://www.carolinajournal.com/nc-law-doesnt-require-disclosures-on-paid-political-social-media-posts/",
    "published": "2026-11-02T07:59:00Z",
    "summary": "Law requires print, radio, and TV political advertisements to include a statement identifying who paid for them. But that does not extend to internet or social media political advertisements, according to NC State Board of Elections guidance The post NC law doesn’t require…"
-  },
-  {
-   "id": "8e8427613afd",
-   "source": "cardinalpine",
-   "title": "Jamie Ager responds to Jennifer Balkcom’s AI-generated drag queen ad",
-   "url": "https://cardinalpine.com/news/jamie-ager-jennifer-balkcoms-ai-drag-queen-ad/",
-   "published": "2026-10-30T22:39:38Z",
-   "summary": "Jamie Ager has responded after his Republican opponent, Jennifer Balkcom, created an AI-generated ad that features him dancing with drag queens. The post Jamie Ager responds to Jennifer Balkcom’s AI-generated drag queen ad appeared first on Cardinal & Pine ."
   }
  ]
 }
