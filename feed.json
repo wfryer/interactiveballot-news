@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:17:09Z",
+ "generatedAt": "2026-12-14T21:47:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 39,
+    "itemCount": 38,
     "newest": "2026-12-10T21:00:34Z"
    }
   },
@@ -1927,14 +1927,6 @@
    "url": "https://cardinalpine.com/news/jamie-ager-jennifer-balkcoms-ai-drag-queen-ad/",
    "published": "2026-10-30T22:39:38Z",
    "summary": "Jamie Ager has responded after his Republican opponent, Jennifer Balkcom, created an AI-generated ad that features him dancing with drag queens. The post Jamie Ager responds to Jennifer Balkcom’s AI-generated drag queen ad appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "a768be753276",
-   "source": "carolinajournal",
-   "title": "Democrat-aligned group targets Republican voters in NC court races",
-   "url": "https://www.carolinajournal.com/democrat-aligned-group-targets-republican-voters-in-nc-court-races/",
-   "published": "2026-10-30T21:34:11Z",
-   "summary": "A group that works to elect Democrats across the country is targeting Republican voters casting ballots in North Carolina Appeals Court races. The post Democrat-aligned group targets Republican voters in NC court races appeared first on Carolina Journal ."
   }
  ]
 }
