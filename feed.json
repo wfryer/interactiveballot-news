@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T18:17:13Z",
+ "generatedAt": "2026-12-14T21:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-14T11:00:15Z"
+    "newest": "2026-12-14T21:10:21Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "ec16e8bd6c0a",
+   "source": "ncnewsline",
+   "title": "US Senate expected to vote on Farm Bill that would delay higher SNAP costs for NC",
+   "url": "https://ncnewsline.com/2026/12/14/us-senate-expected-to-vote-on-farm-bill-that-would-delay-higher-snap-costs-for-nc/",
+   "published": "2026-12-14T21:10:21Z",
+   "summary": "A bill headed for a vote in the U.S. Senate this week would give North Carolina two more years before the state has to start paying a larger share of food assistance benefits. The Farm, Food and National Security Act passed the U.S. House Dec. 11. The legislation includes a…"
+  },
   {
    "id": "d4537e5ce4ab",
    "source": "wfae",
@@ -1103,14 +1111,6 @@
    "url": "https://ncnewsline.com/2026/11/10/do-north-carolinians-have-an-appetite-for-impeachment-heres-what-a-new-poll-finds/",
    "published": "2026-11-10T22:13:31Z",
    "summary": "A week after the 2026 midterm that saw Democrats winning control of both the U.S. House and Senate, a new Elon University poll finds support for the idea of impeachment. The survey of 800 North Carolina adults was conducted before the Nov. 3rd election and released Tuesday. It…"
-  },
-  {
-   "id": "244c5ea64b6b",
-   "source": "ncnewsline",
-   "title": "North Carolina challenges public school students to read 10 million books in 2027",
-   "url": "https://ncnewsline.com/2026/11/10/north-carolina-challenges-public-school-students-to-read-10-million-books-in-2027/",
-   "published": "2026-11-10T21:07:28Z",
-   "summary": "Can North Carolina public school students read 10 million books in one year? State Superintendent Maurice “Mo” Green thinks they can. Green announced the 10 Million Book Challenge on Tuesday, asking the state’s 1.5 million public school students to collectively read 10 million…"
   },
   {
    "id": "b1745128c336",
