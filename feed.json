@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T11:17:17Z",
+ "generatedAt": "2026-12-15T12:47:14Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-15T10:00:00Z"
+    "newest": "2026-12-15T12:30:45Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "e5570b2e9bc4",
+   "source": "wfae",
+   "title": "Charlotte City Council delays vote on proposed air conditioning requirement",
+   "url": "https://www.wfae.org/politics/2026-12-15/charlotte-city-council-delays-vote-on-proposed-air-conditioning-requirement",
+   "published": "2026-12-15T12:30:45Z",
+   "summary": "Charlotte City Council voted 6-5 Monday night to delay action on a proposal requiring air conditioning in homes during the summer.Advocates have argued for months that requiring air conditioning is essential to protecting residents' health as temperatures rise."
+  },
   {
    "id": "a0df74a8da4f",
    "source": "wfae",
@@ -1617,14 +1625,6 @@
    "source": "wfae",
    "title": "These 10 candidates for governor made history in the 2026 election",
    "url": "https://www.wfae.org/politics/2026-11-04/these-10-candidates-for-governor-made-history-in-the-2026-election",
-   "published": "2026-11-04T10:00:00Z",
-   "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
-  },
-  {
-   "id": "cd886ea7bf45",
-   "source": "wfae",
-   "title": "These 9 candidates for governor made history in the 2026 election",
-   "url": "https://www.wfae.org/politics/2026-11-04/these-9-candidates-for-governor-made-history-in-the-2026-election",
    "published": "2026-11-04T10:00:00Z",
    "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
   },
