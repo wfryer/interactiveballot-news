@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:02:07Z",
+ "generatedAt": "2026-12-15T21:17:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-15T12:30:45Z"
+    "newest": "2026-12-15T17:54:39Z"
    }
   },
   {
@@ -225,12 +225,36 @@
  ],
  "items": [
   {
+   "id": "d12a55d105d0",
+   "source": "wunc",
+   "title": "Permitless concealed carry veto override fails in NC House",
+   "url": "https://www.wunc.org/politics/2026-12-15/permitless-concealed-carry-veto-override-failsnc-house",
+   "published": "2026-12-15T20:58:30Z",
+   "summary": "Gov. Josh Stein vetoed Senate Bill 50 in June 2025. The House waited until its last voting day of the biennium to try to override it."
+  },
+  {
    "id": "b1f0956c7e7e",
    "source": "wunc",
    "title": "Permitless concealed carry veto override fails in NC House",
    "url": "https://www.wunc.org/politics/2026-12-15/permitless-concealed-carry-veto-override-fails-in-nc-house",
    "published": "2026-12-15T20:58:30Z",
    "summary": "Gov. Josh Stein vetoed Senate Bill 50 in June 2025. The House waited until its last voting day of the biennium to try to override it."
+  },
+  {
+   "id": "961c59e56a0b",
+   "source": "wunc",
+   "title": "Property tax limitations pass House as NC legislature resumes lame-duck session",
+   "url": "https://www.wunc.org/politics/2026-12-15/property-taxes-nc-legislature-lame-duck-session",
+   "published": "2026-12-15T17:54:39Z",
+   "summary": "The N.C. House is back in session Tuesday for the final days of its lame-duck session before Democrats take the majority. It passed a Republican-sponsored bill that would require local government boards to have a two-thirds majority vote to increase property tax bills."
+  },
+  {
+   "id": "4ba47f3f977b",
+   "source": "wfae",
+   "title": "Property tax limitations pass House as NC legislature resumes lame-duck session",
+   "url": "https://www.wfae.org/politics/2026-12-15/property-taxes-nc-legislature-lame-duck-session",
+   "published": "2026-12-15T17:54:39Z",
+   "summary": "The N.C. House is back in session Tuesday for the final days of its lame-duck session before Democrats take the majority. It passed a Republican-sponsored bill that would require local government boards to have a two-thirds majority vote to increase property tax bills."
   },
   {
    "id": "e5570b2e9bc4",
@@ -1629,14 +1653,6 @@
    "dateOnly": true
   },
   {
-   "id": "f63087c64086",
-   "source": "wfae",
-   "title": "These 10 candidates for governor made history in the 2026 election",
-   "url": "https://www.wfae.org/politics/2026-11-04/these-10-candidates-for-governor-made-history-in-the-2026-election",
-   "published": "2026-11-04T10:00:00Z",
-   "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
-  },
-  {
    "id": "ddcd1f7d3d91",
    "source": "carolinapublicpress",
    "title": "GOP gerrymander backfires in NC, as state’s congressional map goes blue",
@@ -1717,14 +1733,6 @@
    "summary": "NC voters approved all three constitutional amendments on the ballot Tuesday, according to unofficial results from the NC State Board of Elections. The post NC voters approve photo ID, tax amendments appeared first on Carolina Journal ."
   },
   {
-   "id": "298fefca6582",
-   "source": "wunc",
-   "title": "Anita Earls reelected to state Supreme Court",
-   "url": "https://www.wunc.org/politics/2026-11-03/anita-earls-reelected-to-state-supreme-court",
-   "published": "2026-11-04T03:57:24Z",
-   "summary": "Anita Earls, a former civil rights attorney who founded the Southern Coalition for Social Justice, beat Republican challenger Sarah Stevens, a former State Representative."
-  },
-  {
    "id": "5da19b7dbe4e",
    "source": "carolinajournal",
    "title": "Cotham defeated as Democrats flip Mecklenburg House seat",
@@ -1795,14 +1803,6 @@
    "url": "https://www.carolinajournal.com/cooper-defeats-whatley-flips-nc-us-senate-seat-for-democrats/",
    "published": "2026-11-04T02:10:53Z",
    "summary": "For North Carolina, Cooper's election represents another chapter in a political career that has spanned nearly 40 years and six successful statewide elections. The post Cooper defeats Whatley, flips NC US Senate seat for Democrats appeared first on Carolina Journal ."
-  },
-  {
-   "id": "e584635d3d05",
-   "source": "wunc",
-   "title": "Democrat Roy Cooper wins U.S. Senate race",
-   "url": "https://www.wunc.org/politics/2026-11-03/democrat-roy-cooper-wins-u-s-senate-race",
-   "published": "2026-11-04T01:32:43Z",
-   "summary": "Democrat Roy Cooper won North Carolina’s open U.S. Senate seat Tuesday, according to a race call from The Associated Press. Cooper, the former governor, becomes the first Democrat elected to the Senate in North Carolina since 2008."
   },
   {
    "id": "8e8c0f5a8836",
