@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:17:07Z",
+ "generatedAt": "2026-12-15T21:02:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -90,7 +90,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-08T18:50:32Z"
+    "newest": "2026-12-15T20:58:30Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "b1f0956c7e7e",
+   "source": "wunc",
+   "title": "Permitless concealed carry veto override fails in NC House",
+   "url": "https://www.wunc.org/politics/2026-12-15/permitless-concealed-carry-veto-override-fails-in-nc-house",
+   "published": "2026-12-15T20:58:30Z",
+   "summary": "Gov. Josh Stein vetoed Senate Bill 50 in June 2025. The House waited until its last voting day of the biennium to try to override it."
+  },
   {
    "id": "e5570b2e9bc4",
    "source": "wfae",
@@ -1827,14 +1835,6 @@
    "url": "https://cardinalpine.com/news/what-do-i-need-to-vote-in-nc-photo-id/",
    "published": "2026-11-03T18:06:13Z",
    "summary": "Election Day is here, and North Carolina residents should know what ID is required for voters. The post What do I need to vote in NC? ID requirements on Election Day appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "42f4df7e21cc",
-   "source": "wunc",
-   "title": "In blue wave election, Democrats win Senate, flip N.C. House, overperform across the ballot",
-   "url": "https://www.wunc.org/live-updates/midterms-2026-liveblog-cooper-whatley-election-voting",
-   "published": "2026-11-03T18:03:37Z",
-   "summary": "The 2026 Midterms are here. WUNC News has all the results you need to follow on Election Night."
   },
   {
    "id": "f3df901be724",
