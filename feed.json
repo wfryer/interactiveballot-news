@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T07:32:09Z",
+ "generatedAt": "2026-12-15T10:02:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-14T17:26:50Z"
+    "newest": "2026-12-15T10:00:00Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "a0df74a8da4f",
+   "source": "wfae",
+   "title": "Fact Check: Did NC process more than a million voter registrations without proof of citizenship?",
+   "url": "https://www.wfae.org/politics/2026-12-15/fact-check-did-nc-process-more-than-a-million-voter-registrations-without-proof-of-citizenship",
+   "published": "2026-12-15T10:00:00Z",
+   "summary": "It’s time for a fact check of North Carolina politics. A social media post claims Democrats flipped control of North Carolina for the first time since 2010 after processing about 1.4 million new voter registrations without proof of citizenship. For more, Paul Specht of WRAL…"
+  },
   {
    "id": "ec16e8bd6c0a",
    "source": "ncnewsline",
@@ -1617,14 +1625,6 @@
    "source": "wfae",
    "title": "These 9 candidates for governor made history in the 2026 election",
    "url": "https://www.wfae.org/politics/2026-11-04/these-9-candidates-for-governor-made-history-in-the-2026-election",
-   "published": "2026-11-04T10:00:00Z",
-   "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
-  },
-  {
-   "id": "89dd76cbe128",
-   "source": "wfae",
-   "title": "These 9 candidates for governor just made history",
-   "url": "https://www.wfae.org/united-states-world/2026-11-04/these-9-candidates-for-governor-just-made-history",
    "published": "2026-11-04T10:00:00Z",
    "summary": "Voters on Tuesday elected the nation's first Black woman governor and the nation's first Native American woman governor."
   },
