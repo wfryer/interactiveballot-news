@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:32:17Z",
+ "generatedAt": "2026-12-15T23:47:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-15T17:54:39Z"
+    "newest": "2026-12-15T20:58:30Z"
    }
   },
   {
@@ -103,10 +103,9 @@
    "description": "Published by the John Locke Foundation, a North Carolina free-market policy organization. Reports on state politics and elections. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.carolinajournal.com",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 38,
-    "newest": "2026-12-10T21:00:34Z",
-    "error": "https://www.carolinajournal.com/category/politics/feed/: HTTPError: HTTP Error 415: Unsupported Media Type"
+    "newest": "2026-12-10T21:00:34Z"
    }
   },
   {
@@ -246,6 +245,14 @@
    "source": "wunc",
    "title": "Permitless concealed carry veto override fails in NC House",
    "url": "https://www.wunc.org/politics/2026-12-15/permitless-concealed-carry-veto-override-fails-in-nc-house",
+   "published": "2026-12-15T20:58:30Z",
+   "summary": "Gov. Josh Stein vetoed Senate Bill 50 in June 2025. The House waited until its last voting day of the biennium to try to override it."
+  },
+  {
+   "id": "8ca6188c511c",
+   "source": "wfae",
+   "title": "Permitless concealed carry veto override fails in NC House",
+   "url": "https://www.wfae.org/2026-12-15/permitless-concealed-carry-veto-override-failsnc-house",
    "published": "2026-12-15T20:58:30Z",
    "summary": "Gov. Josh Stein vetoed Senate Bill 50 in June 2025. The House waited until its last voting day of the biennium to try to override it."
   },
@@ -1624,14 +1631,6 @@
    "source": "wfae",
    "title": "6 takeaways from Democrats' big wave on election night",
    "url": "https://www.wfae.org/2026-election-voting-news/2026-11-04/6-takeaways-from-democrats-big-wave-on-election-night",
-   "published": "2026-11-04T12:02:38Z",
-   "summary": "The magnitude of the Democrats' outcome was always a possibility, but the depth and breadth of their victories were jaw-dropping."
-  },
-  {
-   "id": "91dcb10c95bd",
-   "source": "wfae",
-   "title": "6 takeaways from Democrats' big wave on election night",
-   "url": "https://www.wfae.org/politics/2026-11-04/6-takeaways-from-democrats-big-wave-on-election-night",
    "published": "2026-11-04T12:02:38Z",
    "summary": "The magnitude of the Democrats' outcome was always a possibility, but the depth and breadth of their victories were jaw-dropping."
   },
