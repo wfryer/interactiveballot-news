@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T23:02:08Z",
+ "generatedAt": "2026-12-15T23:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-14T21:10:21Z"
+    "newest": "2026-12-15T22:58:15Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "b3957f18bc11",
+   "source": "ncnewsline",
+   "title": "A bill making it harder for local governments to raise taxes squeaks out of the NC House",
+   "url": "https://ncnewsline.com/2026/12/15/a-bill-making-it-harder-for-local-governments-to-raise-taxes-squeaks-out-of-the-nc-house/",
+   "published": "2026-12-15T22:58:15Z",
+   "summary": "Local governments would need two-thirds majorities to increase property taxes under a bill that passed the state House on Monday with only two votes to spare. Senate Bill 507 is a partial response to a constitutional amendment voters approved in November requiring the…"
+  },
   {
    "id": "d12a55d105d0",
    "source": "wunc",
@@ -1151,14 +1159,6 @@
    "url": "https://www.wfae.org/2026-11-10/with-provisional-ballots-counted-dems-poised-to-pick-up-yet-another-n-c-congressional-seat-their-11th",
    "published": "2026-11-11T00:18:53Z",
    "summary": "In North Carolina's Third Congressional District, Democrat Raymond Smith took a small lead over U.S. Rep. Greg Murphy. Republicans' stronghold on the district was weakened as part of redistricting."
-  },
-  {
-   "id": "319624768b80",
-   "source": "ncnewsline",
-   "title": "Do North Carolinians have an appetite for impeachment? Here’s what a new poll finds.",
-   "url": "https://ncnewsline.com/2026/11/10/do-north-carolinians-have-an-appetite-for-impeachment-heres-what-a-new-poll-finds/",
-   "published": "2026-11-10T22:13:31Z",
-   "summary": "A week after the 2026 midterm that saw Democrats winning control of both the U.S. House and Senate, a new Elon University poll finds support for the idea of impeachment. The survey of 800 North Carolina adults was conducted before the Nov. 3rd election and released Tuesday. It…"
   },
   {
    "id": "b1745128c336",
