@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T03:32:08Z",
+ "generatedAt": "2026-12-16T11:17:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-16T01:00:53Z"
+    "newest": "2026-12-16T11:00:39Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "ca3b1bdb2656",
+   "source": "ncnewsline",
+   "title": "NC governor’s cannabis council votes to recommend legalization",
+   "url": "https://ncnewsline.com/2026/12/16/nc-governors-cannabis-council-votes-to-recommend-legalization/",
+   "published": "2026-12-16T11:00:39Z",
+   "summary": "After months of research and debate, the North Carolina Advisory Council on Cannabis Tuesday approved a comprehensive list of recommendations to regulate cannabis sales in the state if the legislature and governor approve legalization. The council is recommending North Carolina…"
+  },
   {
    "id": "159164674453",
    "source": "ncnewsline",
@@ -1143,14 +1151,6 @@
    "url": "https://www.wfae.org/politics/2026-11-11/mark-robinson-wife-file-for-chapter-13-bankruptcy-protection",
    "published": "2026-11-11T13:36:01Z",
    "summary": "Former North Carolina Lt. Gov. Mark Robinson and his wife have filed for Chapter 13 bankruptcy protection, a process that allows debtors to reorganize their finances while retaining some assets.WRAL reported that the couple listed less than $800 in bank accounts and nearly…"
-  },
-  {
-   "id": "ee6b1f1f5eb1",
-   "source": "ncnewsline",
-   "title": "Democratic wave in NC flips another Congressional seat as counting wraps up",
-   "url": "https://ncnewsline.com/2026/11/10/democratic-wave-in-nc-flips-a-sixth-congressional-seat-as-counting-wraps-up/",
-   "published": "2026-11-11T01:08:15Z",
-   "summary": "Nov. 3 was a good night for North Carolina Democrats, who rode a blue wave to upset five Republican congressional incumbents and take one open seat. As counting continued Tuesday, another seat appears to have been added to that list. After provisional and cured absentee ballots…"
   },
   {
    "id": "ead2d78eae24",
