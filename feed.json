@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T11:17:08Z",
+ "generatedAt": "2026-12-16T14:02:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,8 +119,8 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 25,
-    "newest": "2026-12-14T05:46:04Z"
+    "itemCount": 26,
+    "newest": "2026-12-16T14:00:00Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "296a958b3952",
+   "source": "cardinalpine",
+   "title": "FEMA delays pushed these rural voters toward Democrats. But a fix won’t be easy.",
+   "url": "https://cardinalpine.com/local/local-news/fema-delays/",
+   "published": "2026-12-16T14:00:00Z",
+   "summary": "President Trump has implemented FEMA delays while advocating for states to take on a larger share of recovery costs. The post FEMA delays pushed these rural voters toward Democrats. But a fix won’t be easy. appeared first on Cardinal & Pine ."
+  },
   {
    "id": "ca3b1bdb2656",
    "source": "ncnewsline",
