@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:17:09Z",
+ "generatedAt": "2026-12-16T16:47:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,8 +104,8 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 38,
-    "newest": "2026-12-10T21:00:34Z"
+    "itemCount": 39,
+    "newest": "2026-12-16T16:36:05Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "e7a0833daafa",
+   "source": "carolinajournal",
+   "title": "All parties now agree 2018 voter ID, tax cap amendment suit is ‘moot’",
+   "url": "https://www.carolinajournal.com/all-parties-now-agree-2018-voter-id-tax-cap-amendment-suit-is-moot/",
+   "published": "2026-12-16T16:36:05Z",
+   "summary": "An eight-year legal battle over two North Carolina state constitutional amendments approved in 2018 is near an end. All parties in the case now agree that the case is moot after last month’s election. The post All parties now agree 2018 voter ID, tax cap amendment suit is ‘moot’…"
+  },
   {
    "id": "17fc8e720877",
    "source": "ncnewsline",
