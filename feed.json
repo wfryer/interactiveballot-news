@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T17:17:09Z",
+ "generatedAt": "2026-12-17T17:47:24Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-16T15:43:38Z"
+    "newest": "2026-12-17T17:16:32Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "f587fb644863",
+   "source": "ncnewsline",
+   "title": "Casino development still possible on Lumbee land in NC after vote falls short",
+   "url": "https://ncnewsline.com/2026/12/17/casino-development-still-possible-on-lumbee-land-in-nc-after-vote-falls-short/",
+   "published": "2026-12-17T17:16:32Z",
+   "summary": "Tuesday’s vote follows months of contention over the prospect of a casino on tribal land."
+  },
   {
    "id": "dfc7462d20b8",
    "source": "wfae",
@@ -1159,14 +1167,6 @@
    "url": "https://www.wunc.org/politics/2026-11-11/nc-legislature-has-a-lame-duck-session-next-week-the-agenda-is-a-mystery",
    "published": "2026-11-11T17:42:26Z",
    "summary": "The state legislature is scheduled to return to Raleigh next week, but no one seems to know what's on the agenda, when votes will take place, or how long it will last."
-  },
-  {
-   "id": "965e0436e79d",
-   "source": "ncnewsline",
-   "title": "GOP incumbent Britt maintains 228-vote lead in closely watched NC Senate race",
-   "url": "https://ncnewsline.com/2026/11/11/gop-incumbent-britt-maintains-228-vote-lead-in-closely-watched-nc-senate-race/",
-   "published": "2026-11-11T17:11:05Z",
-   "summary": "Republican state Sen. Danny Britt maintained a narrow lead over Democratic challenger Catina Hamm in North Carolina’s 24th Senate District. The candidates were separated by just 228 votes Wednesday after officials counted provisional and cured ballots as the race moves toward…"
   },
   {
    "id": "a4f6063f7759",
