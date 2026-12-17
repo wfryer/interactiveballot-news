@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T07:47:12Z",
+ "generatedAt": "2026-12-17T08:02:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 39,
+    "itemCount": 38,
     "newest": "2026-12-16T16:36:05Z"
    }
   },
@@ -1927,14 +1927,6 @@
    "published": "2026-11-02T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "af19a58f94db",
-   "source": "carolinajournal",
-   "title": "NC law doesn’t require disclosures on paid political social media posts",
-   "url": "https://www.carolinajournal.com/nc-law-doesnt-require-disclosures-on-paid-political-social-media-posts/",
-   "published": "2026-11-02T07:59:00Z",
-   "summary": "Law requires print, radio, and TV political advertisements to include a statement identifying who paid for them. But that does not extend to internet or social media political advertisements, according to NC State Board of Elections guidance The post NC law doesn’t require…"
   }
  ]
 }
