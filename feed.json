@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:02:08Z",
+ "generatedAt": "2026-12-17T20:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -90,7 +90,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-15T20:58:30Z"
+    "newest": "2026-12-17T17:26:44Z"
    }
   },
   {
@@ -231,6 +231,14 @@
    "url": "https://ncnewsline.com/2026/12/17/former-state-senator-buck-newton-appointed-to-nc-utilities-commission/",
    "published": "2026-12-17T18:31:50Z",
    "summary": "Former state Sen. Buck Newton has been appointed to the North Carolina Utilities Commission, which regulates utility companies and their rates across the state. State Treasurer Brad Briner announced Wednesday that Newton will fill the seat left vacant by Donald van der Vaart…"
+  },
+  {
+   "id": "3b4fbe776597",
+   "source": "wunc",
+   "title": "Rep. Chuck Edwards votes to uphold President Trump’s veto to avoid releasing Epstein files",
+   "url": "https://www.wunc.org/2026-12-17/rep-chuck-edwards-votes-to-uphold-president-trumps-veto-to-avoid-releasing-epstein-files",
+   "published": "2026-12-17T17:26:44Z",
+   "summary": "The bill, known as the Epstein Files Transparency Act II, was passed nearly two weeks ago. Wednesday night, as it was set to become law, President Trump vetoed the bill."
   },
   {
    "id": "f587fb644863",
@@ -1707,14 +1715,6 @@
    "url": "https://www.carolinajournal.com/gop-holds-state-house-district-5-in-northeastern-nc/",
    "published": "2026-11-04T04:46:51Z",
    "summary": "Democratic challenger Sam Davis III defeated two-term Republican incumbent Rep. Bill Ward in NC House District 5, according to unofficial election results from the NCSBE. The post Davis ousts Ward, flips northeastern NC House seat appeared first on Carolina Journal ."
-  },
-  {
-   "id": "10e8f3f7383f",
-   "source": "wunc",
-   "title": "Raleigh City Council gets a new face in a night dominated by incumbents",
-   "url": "https://www.wunc.org/politics/2026-11-03/raleigh-city-council-election-results-incumbents",
-   "published": "2026-11-04T04:37:55Z",
-   "summary": "2026 election results for the Raleigh Mayor and City Council."
   },
   {
    "id": "fd138ee1d5d5",
