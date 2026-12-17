@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:02:07Z",
+ "generatedAt": "2026-12-17T12:02:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -13,7 +13,7 @@
    "about": "https://www.ncsbe.gov/about",
    "status": {
     "state": "ok",
-    "itemCount": 16,
+    "itemCount": 15,
     "newest": "2026-12-10T12:00:00Z"
    }
   },
@@ -1918,15 +1918,6 @@
    "url": "https://cardinalpine.com/news/nc-cities-free-transportation-election-day/",
    "published": "2026-11-02T17:13:05Z",
    "summary": "Election Day transportation, college basketball tips off, and going deep on Cherokee history. Here are 3 things happening in NC this week. The post Some North Carolina cities are offering free transportation to Election Day polling places appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "a60a6a1d0435",
-   "source": "ncsbe",
-   "title": "State Election Officials to Host Two Press Conferences on Election Day",
-   "url": "https://www.ncsbe.gov/news/press-releases/2026/11/02/state-election-officials-host-two-press-conferences-election-day",
-   "published": "2026-11-02T12:00:00Z",
-   "summary": "",
-   "dateOnly": true
   }
  ]
 }
