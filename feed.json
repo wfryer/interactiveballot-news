@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:32:31Z",
+ "generatedAt": "2026-12-17T20:47:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -103,10 +103,9 @@
    "description": "Published by the John Locke Foundation, a North Carolina free-market policy organization. Reports on state politics and elections. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.carolinajournal.com",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 37,
-    "newest": "2026-12-16T16:36:05Z",
-    "error": "https://www.carolinajournal.com/category/politics/feed/: HTTPError: HTTP Error 415: Unsupported Media Type"
+    "newest": "2026-12-16T16:36:05Z"
    }
   },
   {
@@ -120,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 25,
+    "itemCount": 24,
     "newest": "2026-12-16T14:00:00Z"
    }
   },
@@ -1895,14 +1894,6 @@
    "published": "2026-11-03T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "b5ffbf29994d",
-   "source": "cardinalpine",
-   "title": "Opinion: In NC, a student got turned away from early voting. Here’s what happened next",
-   "url": "https://cardinalpine.com/news/elections/opinion-first-time-voter-in-north-carolina/",
-   "published": "2026-11-02T20:44:59Z",
-   "summary": "A first-time voter in North Carolina reminds us why showing up matters. The post Opinion: In NC, a student got turned away from early voting. Here’s what happened next appeared first on Cardinal & Pine ."
   }
  ]
 }
