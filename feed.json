@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:47:10Z",
+ "generatedAt": "2026-12-17T14:47:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -75,7 +75,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-16T14:57:38Z"
+    "newest": "2026-12-17T14:41:22Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "dfc7462d20b8",
+   "source": "wfae",
+   "title": "NC cannabis council recommends legalizing marijuana for adults 21 and older",
+   "url": "https://www.wfae.org/politics/2026-12-17/nc-cannabis-council-recommends-legalizing-marijuana-for-adults-21-and-older",
+   "published": "2026-12-17T14:41:22Z",
+   "summary": "A panel of business leaders, health experts and law enforcement officials appointed by Gov. Josh Stein has recommended that North Carolina legalize marijuana for adults 21 and older.The North Carolina Advisory Council on Cannabis voted Tuesday to recommend selling marijuana…"
+  },
   {
    "id": "e7a0833daafa",
    "source": "carolinajournal",
@@ -1641,14 +1649,6 @@
    "url": "https://www.carolinajournal.com/murphy-defends-nc03-against-smith-by-thin-margin/",
    "published": "2026-11-04T15:30:00Z",
    "summary": "US Rep. Greg Murphy is locked in a neck and neck race with Democratic challenger Raymond Smith Jr. to defend his seat in NC-3. The post Murphy defends NC-3 against Smith by thin margin appeared first on Carolina Journal ."
-  },
-  {
-   "id": "60b1d2781d26",
-   "source": "wfae",
-   "title": "Election Results: Analysis and insights from the 2026 midterm election",
-   "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-11-03/election-results-analysis-and-insights-from-the-2026-midterm-election",
-   "published": "2026-11-04T14:00:00Z",
-   "summary": "Voting is complete and the results are in, so what do we know about the midterm elections locally and beyond? From consequential and competitive congressional and state office races to down ballot issues on constitutional amendments and city bond proposals, how did it all pan…"
   },
   {
    "id": "4456f6c262b6",
