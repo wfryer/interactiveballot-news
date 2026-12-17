@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:17:09Z",
+ "generatedAt": "2026-12-17T20:32:31Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -103,9 +103,10 @@
    "description": "Published by the John Locke Foundation, a North Carolina free-market policy organization. Reports on state politics and elections. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.carolinajournal.com",
    "status": {
-    "state": "ok",
-    "itemCount": 38,
-    "newest": "2026-12-16T16:36:05Z"
+    "state": "error",
+    "itemCount": 37,
+    "newest": "2026-12-16T16:36:05Z",
+    "error": "https://www.carolinajournal.com/category/politics/feed/: HTTPError: HTTP Error 415: Unsupported Media Type"
    }
   },
   {
@@ -1902,14 +1903,6 @@
    "url": "https://cardinalpine.com/news/elections/opinion-first-time-voter-in-north-carolina/",
    "published": "2026-11-02T20:44:59Z",
    "summary": "A first-time voter in North Carolina reminds us why showing up matters. The post Opinion: In NC, a student got turned away from early voting. Here’s what happened next appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "00f68a73f166",
-   "source": "carolinajournal",
-   "title": "NC early voting tops 2.8M as Democrats match 2018’s 12% turnout edge",
-   "url": "https://www.carolinajournal.com/nc-early-voting-tops-2-8m-as-democrats-match-2018s-12-turnout-edge/",
-   "published": "2026-11-02T20:27:47Z",
-   "summary": "Democrats cast more than a million, or 38.37%, early ballots; unaffiliated voters held the second-largest bloc with 991,939, or 35.18%; and registered Republicans cast 737,349 ballots, or 26.15%. The post NC early voting tops 2.8M as Democrats match 2018’s 12% turnout edge…"
   }
  ]
 }
