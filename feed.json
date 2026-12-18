@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T10:47:28Z",
+ "generatedAt": "2026-12-18T12:02:24Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -13,7 +13,7 @@
    "about": "https://www.ncsbe.gov/about",
    "status": {
     "state": "ok",
-    "itemCount": 15,
+    "itemCount": 12,
     "newest": "2026-12-10T12:00:00Z"
    }
   },
@@ -103,9 +103,10 @@
    "description": "Published by the John Locke Foundation, a North Carolina free-market policy organization. Reports on state politics and elections. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.carolinajournal.com",
    "status": {
-    "state": "ok",
+    "state": "error",
     "itemCount": 37,
-    "newest": "2026-12-16T16:36:05Z"
+    "newest": "2026-12-16T16:36:05Z",
+    "error": "https://www.carolinajournal.com/category/politics/feed/: HTTPError: HTTP Error 415: Unsupported Media Type"
    }
   },
   {
@@ -1867,33 +1868,6 @@
    "url": "https://www.carolinajournal.com/nc-libertarian-posts-ballot-selfie-while-awaiting-4th-circuit-ruling/",
    "published": "2026-11-03T15:39:25Z",
    "summary": "The Libertarian voter challenging North Carolina’s ban on “ballot selfies” posted a photo of her completed ballot on social media Tuesday morning. Susan Hogarth posted the photo while she awaits a federal Appeals Court ruling in her ongoing legal challenge. The post NC…"
-  },
-  {
-   "id": "aa1cba0dab90",
-   "source": "ncsbe",
-   "title": "State Board to Randomly Select Ballot Groupings for Post-Election Audits",
-   "url": "https://www.ncsbe.gov/news/press-releases/2026/11/03/state-board-randomly-select-ballot-groupings-post-election-audits",
-   "published": "2026-11-03T12:00:00Z",
-   "summary": "",
-   "dateOnly": true
-  },
-  {
-   "id": "64a1e2eff2c9",
-   "source": "ncsbe",
-   "title": "State Board Extends Voting in 5 Precincts in 4 Counties",
-   "url": "https://www.ncsbe.gov/news/press-releases/2026/11/03/state-board-extends-voting-5-precincts-4-counties",
-   "published": "2026-11-03T12:00:00Z",
-   "summary": "",
-   "dateOnly": true
-  },
-  {
-   "id": "387e7e184c37",
-   "source": "ncsbe",
-   "title": "State Board Emergency Meeting (Nov. 3, 2026)",
-   "url": "https://www.ncsbe.gov/news/press-releases/2026/11/03/state-board-emergency-meeting-nov-3-2026",
-   "published": "2026-11-03T12:00:00Z",
-   "summary": "",
-   "dateOnly": true
   }
  ]
 }
