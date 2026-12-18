@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T20:02:13Z",
+ "generatedAt": "2026-12-18T21:02:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 37,
+    "itemCount": 36,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1843,14 +1843,6 @@
    "url": "https://cardinalpine.com/news/elections/north-carolina-2026-election-results/",
    "published": "2026-11-04T01:15:00Z",
    "summary": "Democrats claimed big wins in the US Senate, US House, the courts, and won a majority in one chamber of the NC General Assembly. The post North Carolina’s 2026 election: Democrats’ big night keeps getting bigger appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "4c5eb5603743",
-   "source": "carolinajournal",
-   "title": "Lawmakers respond to Stein appeal of election appointment ruling",
-   "url": "https://www.carolinajournal.com/lawmakers-respond-to-stein-appeal-of-election-appointment-ruling/",
-   "published": "2026-11-03T20:55:19Z",
-   "summary": "North Carolina’s top legislative leaders “do not oppose” the state Supreme Court taking up Gov. Josh Stein’s appeal of a lower court ruling on state elections board appointments. But top lawmakers disagree with Stein about the case’s ultimate outcome. The post Lawmakers respond…"
   }
  ]
 }
