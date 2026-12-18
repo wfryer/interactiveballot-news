@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T17:17:12Z",
+ "generatedAt": "2026-12-18T18:02:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 24,
+    "itemCount": 23,
     "newest": "2026-12-16T14:00:00Z"
    }
   },
@@ -1851,14 +1851,6 @@
    "url": "https://cardinalpine.com/news/what-do-i-need-to-vote-in-nc-photo-id/",
    "published": "2026-11-03T18:06:13Z",
    "summary": "Election Day is here, and North Carolina residents should know what ID is required for voters. The post What do I need to vote in NC? ID requirements on Election Day appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "f3df901be724",
-   "source": "cardinalpine",
-   "title": "Roy Cooper looks to flip North Carolina Senate seat by defeating Republican Michael Whatley",
-   "url": "https://cardinalpine.com/news/elections/roy-cooper-michael-whatley-north-carolina/",
-   "published": "2026-11-03T17:59:18Z",
-   "summary": "Roy Cooper's North Carolina race is one of Democrats’ best chances to flip a Republican-held seat as they try to win back control of the chamber. The post Roy Cooper looks to flip North Carolina Senate seat by defeating Republican Michael Whatley appeared first on Cardinal &…"
   }
  ]
 }
