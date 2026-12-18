@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:32:13Z",
+ "generatedAt": "2026-12-18T18:47:34Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -73,10 +73,9 @@
    "description": "Charlotte's NPR member station. Reports on elections, local government and early voting in the Charlotte region. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.wfae.org",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-17T14:41:22Z",
-    "error": "https://www.wfae.org/politics.rss: HTTPError: HTTP Error 403: Forbidden"
+    "newest": "2026-12-17T14:41:22Z"
    }
   },
   {
@@ -89,10 +88,9 @@
    "description": "North Carolina public radio from Chapel Hill and an NPR member. Covers state politics and the 2026 election. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.wunc.org",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-17T17:26:44Z",
-    "error": "https://www.wunc.org/politics.rss: HTTPError: HTTP Error 403: Forbidden"
+    "newest": "2026-12-18T18:17:40Z"
    }
   },
   {
@@ -105,10 +103,9 @@
    "description": "Published by the John Locke Foundation, a North Carolina free-market policy organization. Reports on state politics and elections. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.carolinajournal.com",
    "status": {
-    "state": "error",
+    "state": "ok",
     "itemCount": 36,
-    "newest": "2026-12-16T16:36:05Z",
-    "error": "https://www.carolinajournal.com/category/politics/feed/: HTTPError: HTTP Error 415: Unsupported Media Type"
+    "newest": "2026-12-16T16:36:05Z"
    }
   },
   {
@@ -234,6 +231,14 @@
    "url": "https://cardinalpine.com/news/politics/north-carolina-chuck-edwards-epstein-release/",
    "published": "2026-12-18T18:28:38Z",
    "summary": "Embattled North Carolina congressman Chuck Edwards was one of a few lawmakers who wanted to uphold Trump's veto of the Epstein bill. The post North Carolina’s Chuck Edwards voted ‘no’ to override Trump veto on Epstein Act. Here’s why appeared first on Cardinal & Pine ."
+  },
+  {
+   "id": "3d837c879aef",
+   "source": "wunc",
+   "title": "Apex leaders vote to end contract with Flock cameras",
+   "url": "https://www.wunc.org/politics/2026-12-18/apex-end-contract-flock-cameras",
+   "published": "2026-12-18T18:17:40Z",
+   "summary": "After ending its contract with Flock, the town will consider other automatic license plate readers."
   },
   {
    "id": "50e17d6c36d3",
@@ -1710,14 +1715,6 @@
    "url": "https://www.wunc.org/politics/2026-11-04/richard-ojeda-defeats-republican-hudson-9th-district",
    "published": "2026-11-04T05:30:55Z",
    "summary": "Hudson was the fifth-highest ranking Republican in Congress."
-  },
-  {
-   "id": "9eae8dd24da7",
-   "source": "wunc",
-   "title": "U.S. Congressman Tim Moore, a longtime fixture of NC politics, defeated in reelection bid",
-   "url": "https://www.wunc.org/politics/2026-11-03/congressman-tim-moore-defeated-2026-midterm",
-   "published": "2026-11-04T04:53:55Z",
-   "summary": "Before moving to Congress, Moore was the longest-sitting Speaker of the N.C. House of Representatives."
   },
   {
    "id": "6e8eaf32cbab",
