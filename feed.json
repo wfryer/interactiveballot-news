@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:47:34Z",
+ "generatedAt": "2026-12-18T20:02:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,8 +104,8 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 36,
-    "newest": "2026-12-16T16:36:05Z"
+    "itemCount": 37,
+    "newest": "2026-12-18T19:34:03Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "a7a551d68617",
+   "source": "carolinajournal",
+   "title": "Berger closes 26-year Senate career: ‘We did the day’s work’",
+   "url": "https://www.carolinajournal.com/berger-closes-26-year-senate-career-we-did-the-days-work/",
+   "published": "2026-12-18T19:34:03Z",
+   "summary": "The longtime Senate leader reflected on North Carolina’s rise, thanked colleagues and urged his successors to protect the chamber. The post Berger closes 26-year Senate career: ‘We did the day’s work’ appeared first on Carolina Journal ."
+  },
   {
    "id": "2e8075004fe1",
    "source": "cardinalpine",
