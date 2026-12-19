@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T15:32:11Z",
+ "generatedAt": "2026-12-19T15:47:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 40,
+    "itemCount": 38,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -1657,22 +1657,6 @@
    "url": "https://www.wfae.org/2026-11-04/guilford-voters-pass-quarter-cent-local-sales-tax",
    "published": "2026-11-04T15:51:31Z",
    "summary": "The measure, which states that the sales tax revenue will largely fund teacher salary supplements, passed with 63% of voters supporting it."
-  },
-  {
-   "id": "ec235dc1ea4d",
-   "source": "wfae",
-   "title": "Rock Hill elects three new school board members",
-   "url": "https://www.wfae.org/politics/2026-11-04/rock-hill-elects-three-new-school-board-members",
-   "published": "2026-11-04T15:44:34Z",
-   "summary": "Three new members will join the Rock Hill school board after no incumbents sought reelection for the seats on Tuesday’s ballot.Zach Oxendine, Matt Hiers and Tyler Williams received the most votes in their respective school board races.The Rock Hill school district is the…"
-  },
-  {
-   "id": "3afcc2e05f5b",
-   "source": "wfae",
-   "title": "Charlotte voters approve $425 million bond package, but measures fail in nearby counties",
-   "url": "https://www.wfae.org/politics/2026-11-04/charlotte-voters-approve-425-million-bond-package-but-measures-fail-in-nearby-counties",
-   "published": "2026-11-04T15:42:53Z",
-   "summary": "Charlotte voters approved all three general obligation bond referendums Tuesday, totaling $425 million."
   }
  ]
 }
