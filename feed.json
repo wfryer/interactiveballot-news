@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:47:12Z",
+ "generatedAt": "2026-12-19T23:47:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 34,
+    "itemCount": 33,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 34,
+    "itemCount": 33,
     "newest": "2026-12-18T18:17:40Z"
    }
   },
@@ -1521,22 +1521,6 @@
    "url": "https://www.carolinajournal.com/stein-touts-democratic-gains-lays-out-nc-priorities/",
    "published": "2026-11-05T00:22:00Z",
    "summary": "Democratic NC Gov. Josh Stein took a victory lap at a Wednesday afternoon press conference after Democrats defeated Republicans in many races across the state in yesterday’s general election, which saw Democrats taking control of the House for the first time since 2010. The post…"
-  },
-  {
-   "id": "cfcff7b7afb0",
-   "source": "wunc",
-   "title": "In post-election remarks, NC Gov. Stein calls for compromise with General Assembly",
-   "url": "https://www.wunc.org/politics/2026-11-04/in-post-election-remarks-nc-gov-stein-calls-for-compromise-with-general-assembly",
-   "published": "2026-11-04T23:41:15Z",
-   "summary": "Democrats flipped the N.C. House for the first time since 2010 and almost flipped the N.C. Senate, too."
-  },
-  {
-   "id": "7e53fc09f156",
-   "source": "wfae",
-   "title": "How LaKesha Womack's $56,000 campaign (and President Trump) sunk powerful Republican Tim Moore",
-   "url": "https://www.wfae.org/politics/2026-11-04/how-lakesha-womacks-56-000-campaign-and-president-trump-sunk-powerful-republican-tim-moore",
-   "published": "2026-11-04T23:36:09Z",
-   "summary": "North Carolina's congressional delegation could change from Republicans having 10 of 14 seats to Democrats having 10 of 14 seats."
   }
  ]
 }
