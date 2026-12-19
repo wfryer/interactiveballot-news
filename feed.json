@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T04:32:13Z",
+ "generatedAt": "2026-12-19T04:47:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,7 +59,7 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 9,
+    "itemCount": 8,
     "newest": "2026-12-04T15:31:09Z"
    }
   },
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 26,
+    "itemCount": 25,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1723,22 +1723,6 @@
    "url": "https://www.wunc.org/politics/2026-11-04/richard-ojeda-defeats-republican-hudson-9th-district",
    "published": "2026-11-04T05:30:55Z",
    "summary": "Hudson was the fifth-highest ranking Republican in Congress."
-  },
-  {
-   "id": "6e8eaf32cbab",
-   "source": "carolinajournal",
-   "title": "Davis ousts Ward, flips northeastern NC House seat",
-   "url": "https://www.carolinajournal.com/gop-holds-state-house-district-5-in-northeastern-nc/",
-   "published": "2026-11-04T04:46:51Z",
-   "summary": "Democratic challenger Sam Davis III defeated two-term Republican incumbent Rep. Bill Ward in NC House District 5, according to unofficial election results from the NCSBE. The post Davis ousts Ward, flips northeastern NC House seat appeared first on Carolina Journal ."
-  },
-  {
-   "id": "fd138ee1d5d5",
-   "source": "carolinapublicpress",
-   "title": "Ager’s ‘Mountain Democrat’ campaign in far west flips longtime GOP seat",
-   "url": "https://carolinapublicpress.org/82886/ager-mountain-democrat-campaign-in-far-west-flips-longtime-gop-seat/",
-   "published": "2026-11-04T04:32:46Z",
-   "summary": "Ager parlayed farming legacy to victory in rural mountain counties. Anger over GOP response to Helene also a key factor. Ager’s ‘Mountain Democrat’ campaign in far west flips longtime GOP seat is a story from Carolina Public Press , an award-winning independent newsroom. Our…"
   }
  ]
 }
