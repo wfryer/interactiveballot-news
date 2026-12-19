@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:02:12Z",
+ "generatedAt": "2026-12-19T19:17:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 22,
+    "itemCount": 21,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1601,14 +1601,6 @@
    "url": "https://www.wfae.org/politics/2026-11-04/close-election-races-nc-recounts-provisional-ballots",
    "published": "2026-11-04T20:11:07Z",
    "summary": "Three North Carolina congressional races and seven races for state legislature could be headed for a recount. But even before a recount could be requested, vote tallies in close races could change in the coming days."
-  },
-  {
-   "id": "070f1a77e4ec",
-   "source": "carolinajournal",
-   "title": "Burrows flips NC House District 119",
-   "url": "https://www.carolinajournal.com/burrows-flips-nc-house-district-119/",
-   "published": "2026-11-04T19:10:37Z",
-   "summary": "Democrat Mark Burrows defeated Republican state Rep. Anna Ferguson in North Carolina House District 119, according to unofficial returns, winning the mountain district after campaigning on affordability, public education, and Hurricane Helene recovery. The post Burrows flips NC…"
   }
  ]
 }
