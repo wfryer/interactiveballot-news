@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T03:32:12Z",
+ "generatedAt": "2026-12-19T03:47:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 33,
+    "itemCount": 31,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1787,22 +1787,6 @@
    "url": "https://carolinapublicpress.org/82873/earls-keeps-seat-on-nc-supreme-court/",
    "published": "2026-11-04T03:52:08Z",
    "summary": "Democratic Associate Justice Earls fends off Republican challenger with implications for looming post-2030 NC redistricting decisions. Earls keeps seat on NC Supreme Court is a story from Carolina Public Press , an award-winning independent newsroom. Our breakthrough journalism…"
-  },
-  {
-   "id": "84e439ccbf3d",
-   "source": "carolinajournal",
-   "title": "Republicans lose Senate District 34 in Cabarrus County",
-   "url": "https://www.carolinajournal.com/republicans-lose-senate-district-34-in-cabarrus-county/",
-   "published": "2026-11-04T03:41:12Z",
-   "summary": "With all precincts reporting, Cook secured 46,750 votes, or 57.66%; while Crutchfield had 34,328, or 42.34% of the vote. The post Republicans lose Senate District 34 in Cabarrus County appeared first on Carolina Journal ."
-  },
-  {
-   "id": "9974251f40eb",
-   "source": "carolinajournal",
-   "title": "Russo flips NC House District 117, Balkcom’s seat",
-   "url": "https://www.carolinajournal.com/russo-flips-nc-house-district-117-balkcoms-seat/",
-   "published": "2026-11-04T03:32:29Z",
-   "summary": "Democrat Lynne Russo defeated Republican Chelsea Walsh by 1,530 votes in North Carolina House District 117, flipping a Henderson County seat after a late Republican candidate change reshaped the race. The post Russo flips NC House District 117, Balkcom’s seat appeared first on…"
   }
  ]
 }
