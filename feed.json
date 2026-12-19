@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T02:17:34Z",
+ "generatedAt": "2026-12-19T02:32:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 35,
+    "itemCount": 34,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1819,14 +1819,6 @@
    "url": "https://carolinapublicpress.org/82863/cooper-remains-undefeated-in-nc-elections-with-easy-us-senate-win/",
    "published": "2026-11-04T03:22:19Z",
    "summary": "President Trump's preferred candidate Michael Whatley fared poorly against former Gov. Roy Cooper on good night for Democrats. Cooper remains undefeated in NC elections with easy US Senate win is a story from Carolina Public Press , an award-winning independent newsroom. Our…"
-  },
-  {
-   "id": "b713e113bbec",
-   "source": "carolinajournal",
-   "title": "Ager projected to flip NC-11",
-   "url": "https://www.carolinajournal.com/ager-projected-to-flip-nc-11/",
-   "published": "2026-11-04T02:25:08Z",
-   "summary": "Democrat defeats Balkcom after a late Republican candidate change in a race shaped by Helene recovery and a fundraising gap. The post Ager projected to flip NC-11 appeared first on Carolina Journal ."
   }
  ]
 }
