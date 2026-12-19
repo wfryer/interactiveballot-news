@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T06:02:12Z",
+ "generatedAt": "2026-12-19T07:17:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,7 +59,7 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 8,
+    "itemCount": 7,
     "newest": "2026-12-04T15:31:09Z"
    }
   },
@@ -1699,14 +1699,6 @@
    "published": "2026-11-04T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "ddcd1f7d3d91",
-   "source": "carolinapublicpress",
-   "title": "GOP gerrymander backfires in NC, as state’s congressional map goes blue",
-   "url": "https://carolinapublicpress.org/82900/gop-gerrymander-backfires-in-nc-as-states-congressional-map-goes-blue/",
-   "published": "2026-11-04T07:03:59Z",
-   "summary": "Not only did gerrymander not rip away Don Davis' congressional seat, but NC Republicans assumed to be safe ended up losing. GOP gerrymander backfires in NC, as state’s congressional map goes blue is a story from Carolina Public Press , an award-winning independent newsroom. Our…"
   }
  ]
 }
