@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T19:17:13Z",
+ "generatedAt": "2026-12-19T20:17:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 37,
+    "itemCount": 35,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 37,
+    "itemCount": 35,
     "newest": "2026-12-18T18:17:40Z"
    }
   },
@@ -1569,38 +1569,6 @@
    "url": "https://www.wfae.org/politics/2026-11-04/monroe-elects-first-black-woman-mayor",
    "published": "2026-11-04T20:56:38Z",
    "summary": "Voters in Monroe elected Surluta Anthony as the city's next mayor, part of a broader Democratic sweep in local races. Anthony defeated Republican City Council member David Dotson by 16 percentage points. She will become the first Black woman elected mayor of Monroe."
-  },
-  {
-   "id": "e66ebfb0da43",
-   "source": "wunc",
-   "title": "What's next for 10 close election contests in NC?",
-   "url": "https://www.wunc.org/politics/2026-11-04/10-close-election-contests-in-nc-recounts-provisional-ballots",
-   "published": "2026-11-04T20:11:07Z",
-   "summary": "Three North Carolina congressional races and seven races for state legislature could be headed for a recount. But even before a recount could be requested, vote tallies in close races could change in the coming days."
-  },
-  {
-   "id": "a4144071e6ff",
-   "source": "wunc",
-   "title": "What's next for 10 close election contests in NC?",
-   "url": "https://www.wunc.org/politics/2026-11-04/close-election-races-nc-recounts-provisional-ballots",
-   "published": "2026-11-04T20:11:07Z",
-   "summary": "Three North Carolina congressional races and seven races for state legislature could be headed for a recount. But even before a recount could be requested, vote tallies in close races could change in the coming days."
-  },
-  {
-   "id": "8a5e8f7b4ab1",
-   "source": "wfae",
-   "title": "What's next for 10 close election contests in NC?",
-   "url": "https://www.wfae.org/2026-11-04/10-close-election-contests-in-nc-recounts-provisional-ballots",
-   "published": "2026-11-04T20:11:07Z",
-   "summary": "Three North Carolina congressional races and seven races for state legislature could be headed for a recount. But even before a recount could be requested, vote tallies in close races could change in the coming days."
-  },
-  {
-   "id": "661eb4514306",
-   "source": "wfae",
-   "title": "What's next for 10 close election contests in NC?",
-   "url": "https://www.wfae.org/politics/2026-11-04/close-election-races-nc-recounts-provisional-ballots",
-   "published": "2026-11-04T20:11:07Z",
-   "summary": "Three North Carolina congressional races and seven races for state legislature could be headed for a recount. But even before a recount could be requested, vote tallies in close races could change in the coming days."
   }
  ]
 }
