@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T17:17:13Z",
+ "generatedAt": "2026-12-19T17:32:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 23,
+    "itemCount": 22,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1617,14 +1617,6 @@
    "url": "https://cardinalpine.com/local/asheville-voters-housing-open-spaces-bonds/",
    "published": "2026-11-04T17:48:37Z",
    "summary": "Buncombe County’s voters have authorized local government to borrow $70 million over the next 20 years for housing and open spaces. The post Asheville area voters approve $70M in new bonds for housing, open space appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "fc9d42b93e69",
-   "source": "carolinajournal",
-   "title": "Womack unseats Moore, flips NC14 blue",
-   "url": "https://www.carolinajournal.com/womack-unseats-moore-flips-nc14-blue/",
-   "published": "2026-11-04T17:30:00Z",
-   "summary": "US Rep. Tim Moore, R-NC14 loses seat as part of upset, in which several red districts flipped blue. The post Womack unseats Moore, flips NC14 blue appeared first on Carolina Journal ."
   }
  ]
 }
