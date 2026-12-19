@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T03:17:13Z",
+ "generatedAt": "2026-12-19T03:32:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,7 +59,7 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 11,
+    "itemCount": 10,
     "newest": "2026-12-04T15:31:09Z"
    }
   },
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 34,
+    "itemCount": 33,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1803,22 +1803,6 @@
    "url": "https://www.carolinajournal.com/russo-flips-nc-house-district-117-balkcoms-seat/",
    "published": "2026-11-04T03:32:29Z",
    "summary": "Democrat Lynne Russo defeated Republican Chelsea Walsh by 1,530 votes in North Carolina House District 117, flipping a Henderson County seat after a late Republican candidate change reshaped the race. The post Russo flips NC House District 117, Balkcom’s seat appeared first on…"
-  },
-  {
-   "id": "dfcaae41b1c4",
-   "source": "carolinajournal",
-   "title": "Democrat leads by 34 votes in western NC House race with all precincts reporting",
-   "url": "https://www.carolinajournal.com/democrat-leads-by-34-votes-in-western-nc-house-race-with-all-precincts-reporting/",
-   "published": "2026-11-04T03:25:43Z",
-   "summary": "The 34-vote margin places the contest well within North Carolina's statutory recount threshold. The post Democrat leads by 34 votes in western NC House race with all precincts reporting appeared first on Carolina Journal ."
-  },
-  {
-   "id": "f052ce078b2f",
-   "source": "carolinapublicpress",
-   "title": "Cooper remains undefeated in NC elections with easy US Senate win",
-   "url": "https://carolinapublicpress.org/82863/cooper-remains-undefeated-in-nc-elections-with-easy-us-senate-win/",
-   "published": "2026-11-04T03:22:19Z",
-   "summary": "President Trump's preferred candidate Michael Whatley fared poorly against former Gov. Roy Cooper on good night for Democrats. Cooper remains undefeated in NC elections with easy US Senate win is a story from Carolina Public Press , an award-winning independent newsroom. Our…"
   }
  ]
 }
