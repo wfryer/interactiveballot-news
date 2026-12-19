@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:02:12Z",
+ "generatedAt": "2026-12-19T16:32:14Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 38,
+    "itemCount": 37,
     "newest": "2026-12-18T18:17:40Z"
    }
   },
@@ -1641,14 +1641,6 @@
    "url": "https://cardinalpine.com/news/north-carolina-constitutional-amendments-2/",
    "published": "2026-11-04T16:59:02Z",
    "summary": "The amendments authorize lawmakers to impose limits on local governments’ power to raise property taxes, cap the state income tax, and require photo ID for all voters — not just those voting in person. The post North Carolina voters pass all 3 constitutional amendments on ballot…"
-  },
-  {
-   "id": "2d95dd2cde44",
-   "source": "wunc",
-   "title": "Trump-backed Republican redistricting sought a midterm edge. It didn't work",
-   "url": "https://www.wunc.org/politics/2026-11-04/trump-backed-republican-redistricting-midterm-edge",
-   "published": "2026-11-04T16:17:56Z",
-   "summary": "Republicans' plan to redraw congressional districts to their advantage has failed to work in the midterm elections. President Donald Trump urged fellow Republicans last year to reshape U.S. House districts to try to hold onto a slim House majority."
   }
  ]
 }
