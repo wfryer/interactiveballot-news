@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:17:13Z",
+ "generatedAt": "2026-12-19T21:02:20Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 35,
+    "itemCount": 34,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -1561,14 +1561,6 @@
    "url": "https://www.carolinajournal.com/nrcc-chair-richard-hudson-unseated-flipping-nc-9-blue/",
    "published": "2026-11-04T21:06:06Z",
    "summary": "Ojeda unseats NRCC chair US Rep. Richard Hudson, flipping NC09 blue. The post NRCC Chair Richard Hudson unseated, flipping NC-9 blue appeared first on Carolina Journal ."
-  },
-  {
-   "id": "fdba5eb58ab5",
-   "source": "wfae",
-   "title": "Monroe elects first Black woman mayor",
-   "url": "https://www.wfae.org/politics/2026-11-04/monroe-elects-first-black-woman-mayor",
-   "published": "2026-11-04T20:56:38Z",
-   "summary": "Voters in Monroe elected Surluta Anthony as the city's next mayor, part of a broader Democratic sweep in local races. Anthony defeated Republican City Council member David Dotson by 16 percentage points. She will become the first Black woman elected mayor of Monroe."
   }
  ]
 }
