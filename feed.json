@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:02:20Z",
+ "generatedAt": "2026-12-19T21:17:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 21,
+    "itemCount": 20,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1553,14 +1553,6 @@
    "url": "https://www.carolinajournal.com/nc-house-senate-majorities-take-shape-as-close-races-remain-unresolved/",
    "published": "2026-11-04T21:27:40Z",
    "summary": "Unofficial results project a 71-seat Democratic House majority and a 26-24 Republican Senate edge, with six legislative races in recount range. The post NC House, Senate majorities take shape as close races remain unresolved appeared first on Carolina Journal ."
-  },
-  {
-   "id": "b0b9f06c19da",
-   "source": "carolinajournal",
-   "title": "NRCC Chair Richard Hudson unseated, flipping NC-9 blue",
-   "url": "https://www.carolinajournal.com/nrcc-chair-richard-hudson-unseated-flipping-nc-9-blue/",
-   "published": "2026-11-04T21:06:06Z",
-   "summary": "Ojeda unseats NRCC chair US Rep. Richard Hudson, flipping NC09 blue. The post NRCC Chair Richard Hudson unseated, flipping NC-9 blue appeared first on Carolina Journal ."
   }
  ]
 }
