@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:17:11Z",
+ "generatedAt": "2026-12-19T02:17:34Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 36,
+    "itemCount": 35,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1827,14 +1827,6 @@
    "url": "https://www.carolinajournal.com/ager-projected-to-flip-nc-11/",
    "published": "2026-11-04T02:25:08Z",
    "summary": "Democrat defeats Balkcom after a late Republican candidate change in a race shaped by Helene recovery and a fundraising gap. The post Ager projected to flip NC-11 appeared first on Carolina Journal ."
-  },
-  {
-   "id": "28db720e9507",
-   "source": "carolinajournal",
-   "title": "Cooper defeats Whatley, flips NC US Senate seat for Democrats",
-   "url": "https://www.carolinajournal.com/cooper-defeats-whatley-flips-nc-us-senate-seat-for-democrats/",
-   "published": "2026-11-04T02:10:53Z",
-   "summary": "For North Carolina, Cooper's election represents another chapter in a political career that has spanned nearly 40 years and six successful statewide elections. The post Cooper defeats Whatley, flips NC US Senate seat for Democrats appeared first on Carolina Journal ."
   }
  ]
 }
