@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:32:14Z",
+ "generatedAt": "2026-12-19T17:02:10Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 21,
+    "itemCount": 20,
     "newest": "2026-12-18T18:28:38Z"
    }
   },
@@ -1633,14 +1633,6 @@
    "url": "https://www.carolinajournal.com/dems-flip-both-alamance-nc-house-seats-gop-holds-nc-senate-seat/",
    "published": "2026-11-04T17:09:08Z",
    "summary": "Democrats Ian Baltutis and LeVon Barnes defeated Republicans Ryan Moffitt and Dennis Riddell, giving their party control of both Alamance County House districts for the first time in at least 24 years. The post Dems flip both Alamance NC House seats, GOP holds NC Senate seat…"
-  },
-  {
-   "id": "c4350d105f9c",
-   "source": "cardinalpine",
-   "title": "North Carolina voters pass all 3 constitutional amendments on ballot",
-   "url": "https://cardinalpine.com/news/north-carolina-constitutional-amendments-2/",
-   "published": "2026-11-04T16:59:02Z",
-   "summary": "The amendments authorize lawmakers to impose limits on local governments’ power to raise property taxes, cap the state income tax, and require photo ID for all voters — not just those voting in person. The post North Carolina voters pass all 3 constitutional amendments on ballot…"
   }
  ]
 }
