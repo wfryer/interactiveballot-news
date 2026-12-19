@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:02:13Z",
+ "generatedAt": "2026-12-19T15:32:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 25,
+    "itemCount": 24,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1673,14 +1673,6 @@
    "url": "https://www.wfae.org/politics/2026-11-04/charlotte-voters-approve-425-million-bond-package-but-measures-fail-in-nearby-counties",
    "published": "2026-11-04T15:42:53Z",
    "summary": "Charlotte voters approved all three general obligation bond referendums Tuesday, totaling $425 million."
-  },
-  {
-   "id": "3d1b86d15bac",
-   "source": "carolinajournal",
-   "title": "Murphy defends NC-3 against Smith by thin margin",
-   "url": "https://www.carolinajournal.com/murphy-defends-nc03-against-smith-by-thin-margin/",
-   "published": "2026-11-04T15:30:00Z",
-   "summary": "US Rep. Greg Murphy is locked in a neck and neck race with Democratic challenger Raymond Smith Jr. to defend his seat in NC-3. The post Murphy defends NC-3 against Smith by thin margin appeared first on Carolina Journal ."
   }
  ]
 }
