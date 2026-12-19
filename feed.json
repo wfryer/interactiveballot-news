@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T17:02:10Z",
+ "generatedAt": "2026-12-19T17:17:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 24,
+    "itemCount": 23,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1625,14 +1625,6 @@
    "url": "https://www.carolinajournal.com/womack-unseats-moore-flips-nc14-blue/",
    "published": "2026-11-04T17:30:00Z",
    "summary": "US Rep. Tim Moore, R-NC14 loses seat as part of upset, in which several red districts flipped blue. The post Womack unseats Moore, flips NC14 blue appeared first on Carolina Journal ."
-  },
-  {
-   "id": "c9c470a684f7",
-   "source": "carolinajournal",
-   "title": "Dems flip both Alamance NC House seats, GOP holds NC Senate seat",
-   "url": "https://www.carolinajournal.com/dems-flip-both-alamance-nc-house-seats-gop-holds-nc-senate-seat/",
-   "published": "2026-11-04T17:09:08Z",
-   "summary": "Democrats Ian Baltutis and LeVon Barnes defeated Republicans Ryan Moffitt and Dennis Riddell, giving their party control of both Alamance County House districts for the first time in at least 24 years. The post Dems flip both Alamance NC House seats, GOP holds NC Senate seat…"
   }
  ]
 }
