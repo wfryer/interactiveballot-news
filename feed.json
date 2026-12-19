@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T04:47:13Z",
+ "generatedAt": "2026-12-19T05:32:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 40,
+    "itemCount": 39,
     "newest": "2026-12-18T18:17:40Z"
    }
   },
@@ -1715,14 +1715,6 @@
    "url": "https://www.wunc.org/politics/2026-11-04/voters-approve-constitutional-amendments-around-voter-id-and-capping-taxes",
    "published": "2026-11-04T05:44:30Z",
    "summary": "The amendments will expand its voter identification rules, cap the state income tax at 3.5%, and limit property tax increase that local governments can impose."
-  },
-  {
-   "id": "d1d5bdfcb5bb",
-   "source": "wunc",
-   "title": "Ojeda defeats Republican campaign chairman Hudson in NC's 9th Congressional District",
-   "url": "https://www.wunc.org/politics/2026-11-04/richard-ojeda-defeats-republican-hudson-9th-district",
-   "published": "2026-11-04T05:30:55Z",
-   "summary": "Hudson was the fifth-highest ranking Republican in Congress."
   }
  ]
 }
