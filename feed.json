@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T03:47:12Z",
+ "generatedAt": "2026-12-19T04:02:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,7 +59,7 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 10,
+    "itemCount": 9,
     "newest": "2026-12-04T15:31:09Z"
    }
   },
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 31,
+    "itemCount": 27,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1747,46 +1747,6 @@
    "url": "https://www.carolinajournal.com/davis-holds-seat-buckhout-concedes-in-nc-1/",
    "published": "2026-11-04T04:29:53Z",
    "summary": "US Rep. Don Davis, D-NC1, is projected to hold his seat after the most expensive race in US House history. The post Davis holds seat, Buckhout concedes in NC-1 appeared first on Carolina Journal ."
-  },
-  {
-   "id": "bd6a18fac13d",
-   "source": "carolinajournal",
-   "title": "Democrats sweep NC Supreme Court, Appeals Court races",
-   "url": "https://www.carolinajournal.com/democrats-sweep-nc-supreme-court-appeals-court-races/",
-   "published": "2026-11-04T04:00:00Z",
-   "summary": "Democrats successfully defended a North Carolina Supreme Court seat and three seats on the state Court of Appeals Tuesday. The post Democrats sweep NC Supreme Court, Appeals Court races appeared first on Carolina Journal ."
-  },
-  {
-   "id": "c835352c39a5",
-   "source": "carolinajournal",
-   "title": "NC voters approve photo ID, tax amendments",
-   "url": "https://www.carolinajournal.com/nc-voters-approve-photo-id-tax-amendments/",
-   "published": "2026-11-04T03:59:37Z",
-   "summary": "NC voters approved all three constitutional amendments on the ballot Tuesday, according to unofficial results from the NC State Board of Elections. The post NC voters approve photo ID, tax amendments appeared first on Carolina Journal ."
-  },
-  {
-   "id": "5da19b7dbe4e",
-   "source": "carolinajournal",
-   "title": "Cotham defeated as Democrats flip Mecklenburg House seat",
-   "url": "https://www.carolinajournal.com/cotham-defeated-as-democrats-flip-mecklenburg-house-seat/",
-   "published": "2026-11-04T03:56:49Z",
-   "summary": "Mecklenburg County’s only Republican state House member, Rep. Tricia Cotham, has lost her bid for re-election in House District 105, being defeated by her Democratic challenger, former Matthews Town Commissioner and small business owner, Ken McCool, in Tuesday’s general…"
-  },
-  {
-   "id": "7e8b0c74244c",
-   "source": "carolinajournal",
-   "title": "Dems flip 2 Cabarrus County NC House seats",
-   "url": "https://www.carolinajournal.com/dems-flip-2-cabarrus-county-nc-house-seats/",
-   "published": "2026-11-04T03:55:16Z",
-   "summary": "Two Republican incumbents for Cabarrus County's NC House delegation, Reps. Brian Echevarria and Jonathan Almond, have lost their races for re-election. The post Dems flip 2 Cabarrus County NC House seats appeared first on Carolina Journal ."
-  },
-  {
-   "id": "cdfedecd117d",
-   "source": "carolinapublicpress",
-   "title": "Earls keeps seat on NC Supreme Court",
-   "url": "https://carolinapublicpress.org/82873/earls-keeps-seat-on-nc-supreme-court/",
-   "published": "2026-11-04T03:52:08Z",
-   "summary": "Democratic Associate Justice Earls fends off Republican challenger with implications for looming post-2030 NC redistricting decisions. Earls keeps seat on NC Supreme Court is a story from Carolina Public Press , an award-winning independent newsroom. Our breakthrough journalism…"
   }
  ]
 }
