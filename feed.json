@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:32:13Z",
+ "generatedAt": "2026-12-20T16:17:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 31,
+    "itemCount": 30,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -1472,14 +1472,6 @@
    "url": "https://www.wfae.org/2026-11-05/constitutional-amendment-tax-limit-public-schools",
    "published": "2026-11-05T20:00:41Z",
    "summary": "Public school advocates say they worry what the new tax limits will mean for public schools, which they say are already underfunded."
-  },
-  {
-   "id": "c0c9d57241bd",
-   "source": "wfae",
-   "title": "NC voters went blue, but they gave the GOP 3 big wins",
-   "url": "https://www.wfae.org/politics/2026-11-05/nc-voters-went-blue-but-they-gave-the-gop-3-big-wins",
-   "published": "2026-11-05T16:16:11Z",
-   "summary": "Even as Democrats gained ground, voters approved constitutional amendments limiting taxes and strengthening voter ID requirements. Here’s what changed."
   }
  ]
 }
