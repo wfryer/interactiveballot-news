@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:32:11Z",
+ "generatedAt": "2026-12-20T23:47:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 32,
+    "itemCount": 30,
     "newest": "2026-12-18T18:17:40Z"
    }
   },
@@ -1424,22 +1424,6 @@
    "url": "https://www.wfae.org/politics/2026-11-06/tillis-calls-for-trump-to-remove-hegseth-before-leaving-senate",
    "published": "2026-11-06T14:29:34Z",
    "summary": "Former Gov. Roy Cooper defeated Michael Whatley in North Carolina’s U.S. Senate race, but Republican Sen. Thom Tillis will continue serving until January.Tillis has been critical of Defense Secretary Pete Hegseth. In an interview with CNN the day after the election, Tillis said…"
-  },
-  {
-   "id": "79405338236a",
-   "source": "wunc",
-   "title": "How North Carolina Democrats flipped several House seats in historically GOP districts",
-   "url": "https://www.wunc.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
-   "published": "2026-11-05T23:34:36Z",
-   "summary": "All of these seats were in districts redrawn in 2023 to favor Republican candidates."
-  },
-  {
-   "id": "1a805aeeae03",
-   "source": "wunc",
-   "title": "How North Carolina Democrats flipped several House seats in historically GOP districts",
-   "url": "https://www.wunc.org/politics/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
-   "published": "2026-11-05T23:34:36Z",
-   "summary": "All of these seats were in districts redrawn in 2023 to favor Republican candidates."
   }
  ]
 }
