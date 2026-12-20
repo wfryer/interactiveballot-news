@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:02:11Z",
+ "generatedAt": "2026-12-20T21:32:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 17,
+    "itemCount": 16,
     "newest": "2026-12-18T18:28:38Z"
    }
   },
@@ -1440,14 +1440,6 @@
    "url": "https://www.wunc.org/politics/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
    "published": "2026-11-05T23:34:36Z",
    "summary": "All of these seats were in districts redrawn in 2023 to favor Republican candidates."
-  },
-  {
-   "id": "2aba460238fe",
-   "source": "cardinalpine",
-   "title": "The aftermath of the 2026 midterm elections in North Carolina: Here’s what comes next",
-   "url": "https://cardinalpine.com/news/elections/2026-elections-north-carolina/",
-   "published": "2026-11-05T21:30:00Z",
-   "summary": "Across the US, including in North Carolina, Democrats won elections in legislative congressional districts that once seemed impossible. The post The aftermath of the 2026 midterm elections in North Carolina: Here’s what comes next appeared first on Cardinal & Pine ."
   }
  ]
 }
