@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:02:13Z",
+ "generatedAt": "2026-12-20T20:32:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 19,
+    "itemCount": 18,
     "newest": "2026-12-18T18:28:38Z"
    }
   },
@@ -1456,14 +1456,6 @@
    "url": "https://cardinalpine.com/news/roy-coopers-us-senate-victory/",
    "published": "2026-11-05T20:57:00Z",
    "summary": "US Sen.-elect Roy Cooper received 1.728 million early votes, enough to win even if he hadn't received a single vote on Election Day. The post How impressive was Roy Cooper’s US Senate victory? appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "434eaed6a12c",
-   "source": "cardinalpine",
-   "title": "Why North Carolina’s midterm turnout was so astonishing",
-   "url": "https://cardinalpine.com/news/good-news-friday-turnout-north-carolina/",
-   "published": "2026-11-05T20:20:13Z",
-   "summary": "North Carolina turnout hasn't been this high since 1990. Plus, a post-Helene rescue mission and a state park gets bigger and prettier. The post Why North Carolina’s midterm turnout was so astonishing appeared first on Cardinal & Pine ."
   }
  ]
 }
