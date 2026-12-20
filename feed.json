@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T00:25:58Z",
+ "generatedAt": "2026-12-20T01:02:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 33,
+    "itemCount": 32,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -1505,14 +1505,6 @@
    "published": "2026-11-05T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "39cc7cc930d7",
-   "source": "wfae",
-   "title": "‘We're going to get some stuff freaking done’: Roney unseats Manheimer in rematch for Asheville mayor",
-   "url": "https://www.wfae.org/2026-11-04/were-going-to-get-some-stuff-freaking-done-roney-unseats-manheimer-in-rematch-for-asheville-mayor",
-   "published": "2026-11-05T00:52:15Z",
-   "summary": "Kim Roney led a grassroots campaign that mobilized through every corner of the city. It powered her to a victory over longtime incumbent Esther Manheimer, who has held the position since 2013."
   }
  ]
 }
