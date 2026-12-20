@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:02:12Z",
+ "generatedAt": "2026-12-20T12:17:14Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 32,
+    "itemCount": 31,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 33,
+    "itemCount": 32,
     "newest": "2026-12-18T18:17:40Z"
    }
   },
@@ -1480,22 +1480,6 @@
    "url": "https://www.wfae.org/politics/2026-11-05/nc-voters-went-blue-but-they-gave-the-gop-3-big-wins",
    "published": "2026-11-05T16:16:11Z",
    "summary": "Even as Democrats gained ground, voters approved constitutional amendments limiting taxes and strengthening voter ID requirements. Here’s what changed."
-  },
-  {
-   "id": "4ead354380c4",
-   "source": "wunc",
-   "title": "Despite losing party support, Shelly Headen flips Republican House seat",
-   "url": "https://www.wunc.org/2026-11-05/after-losing-party-support-shelly-headen-still-flips-republican-house-seat",
-   "published": "2026-11-05T12:10:17Z",
-   "summary": "She defeated incumbent John Blust by just 233 votes, despite losing her own party's support over inflammatory social media posts."
-  },
-  {
-   "id": "1afdda97ac9c",
-   "source": "wfae",
-   "title": "Despite losing party support, Shelly Headen flips Republican House seat",
-   "url": "https://www.wfae.org/2026-11-05/after-losing-party-support-shelly-headen-still-flips-republican-house-seat",
-   "published": "2026-11-05T12:10:17Z",
-   "summary": "She defeated incumbent John Blust by just 233 votes, despite losing her own party's support over inflammatory social media posts."
   }
  ]
 }
