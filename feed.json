@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:47:13Z",
+ "generatedAt": "2026-12-20T00:25:58Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 19,
+    "itemCount": 18,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1513,14 +1513,6 @@
    "url": "https://www.wfae.org/2026-11-04/were-going-to-get-some-stuff-freaking-done-roney-unseats-manheimer-in-rematch-for-asheville-mayor",
    "published": "2026-11-05T00:52:15Z",
    "summary": "Kim Roney led a grassroots campaign that mobilized through every corner of the city. It powered her to a victory over longtime incumbent Esther Manheimer, who has held the position since 2013."
-  },
-  {
-   "id": "2fed5e6b162a",
-   "source": "carolinajournal",
-   "title": "Stein touts Democratic gains, lays out NC priorities",
-   "url": "https://www.carolinajournal.com/stein-touts-democratic-gains-lays-out-nc-priorities/",
-   "published": "2026-11-05T00:22:00Z",
-   "summary": "Democratic NC Gov. Josh Stein took a victory lap at a Wednesday afternoon press conference after Democrats defeated Republicans in many races across the state in yesterday’s general election, which saw Democrats taking control of the House for the first time since 2010. The post…"
   }
  ]
 }
