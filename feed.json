@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:17:14Z",
+ "generatedAt": "2026-12-20T13:17:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -73,9 +73,10 @@
    "description": "Charlotte's NPR member station. Reports on elections, local government and early voting in the Charlotte region. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.wfae.org",
    "status": {
-    "state": "ok",
+    "state": "error",
     "itemCount": 31,
-    "newest": "2026-12-17T14:41:22Z"
+    "newest": "2026-12-17T14:41:22Z",
+    "error": "https://www.wfae.org/politics.rss: HTTPError: HTTP Error 403: Forbidden"
    }
   },
   {
@@ -88,9 +89,10 @@
    "description": "North Carolina public radio from Chapel Hill and an NPR member. Covers state politics and the 2026 election. Only posts that mention elections or voting are shown here.",
    "homepage": "https://www.wunc.org",
    "status": {
-    "state": "ok",
+    "state": "error",
     "itemCount": 32,
-    "newest": "2026-12-18T18:17:40Z"
+    "newest": "2026-12-18T18:17:40Z",
+    "error": "https://www.wunc.org/politics.rss: HTTPError: HTTP Error 403: Forbidden"
    }
   },
   {
