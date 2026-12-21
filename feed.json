@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:02:13Z",
+ "generatedAt": "2026-12-21T21:47:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 17,
+    "itemCount": 16,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1392,14 +1392,6 @@
    "url": "https://www.wunc.org/politics/2026-11-09/congress-is-coming-back-to-washington-heres-what-to-expect",
    "published": "2026-11-09T10:00:00Z",
    "summary": "Lawmakers are coming back to Washington this week after the midterm elections. Republicans plan to finish work on several outstanding issues before Democrats take control of Congress in January."
-  },
-  {
-   "id": "09043463008d",
-   "source": "carolinajournal",
-   "title": "NC elections director cautions staff after Senate District 24 comments",
-   "url": "https://www.carolinajournal.com/nc-elections-director-cautions-staff-after-senate-district-24-comments/",
-   "published": "2026-11-06T21:35:11Z",
-   "summary": "The State Board of Elections' executive director cautioned local elections officials Friday against commenting on election outcomes. Sam Hayes issued a statement responding to a WRAL report about the vote count in this week's state Senate District 24 election. The post NC…"
   }
  ]
 }
