@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T17:47:13Z",
+ "generatedAt": "2026-12-21T21:02:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-18T21:02:19Z"
+    "newest": "2026-12-21T20:25:15Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "49077faade49",
+   "source": "ncnewsline",
+   "title": "Will North Carolina voters have the final say on cannabis in 2027?",
+   "url": "https://ncnewsline.com/2026/12/21/will-north-carolina-voters-have-the-final-say-on-cannabis-in-2027/",
+   "published": "2026-12-21T20:25:15Z",
+   "summary": "Senate Democratic Leader Sydney Batch says when it comes to cannabis legalization in North Carolina, she favors letting the voters decide. “You can send a constitutional amendment to the people and say, ‘What do you want?'” Batch, D-Wake County, told reporters on the final day…"
+  },
   {
    "id": "7770a3cd0261",
    "source": "wunc",
@@ -1118,14 +1126,6 @@
    "url": "https://www.carolinajournal.com/nc-house-republicans-weigh-final-moves-before-democrats-take-control/",
    "published": "2026-11-13T20:19:59Z",
    "summary": "With Democrats set to control the NC House in January, Republican leaders face decisions on veto overrides, unfinished legislation, and possible power shifts. The post NC House Republicans weigh final moves before Democrats take control appeared first on Carolina Journal ."
-  },
-  {
-   "id": "e8e948e8074a",
-   "source": "ncnewsline",
-   "title": "Prediction markets offered another way to forecast NC’s elections. But should voters trust them?",
-   "url": "https://ncnewsline.com/2026/11/13/prediction-markets-offered-another-way-to-forecast-ncs-elections-but-should-voters-trust-them/",
-   "published": "2026-11-13T19:55:38Z",
-   "summary": "The growing popularity of platforms such as Kalshi and Polymarket has brought prediction markets into mainstream political coverage, with their odds increasingly appearing on-screen alongside traditional polling and election forecasts. Those markets correctly anticipated…"
   },
   {
    "id": "b2ca8d0fc5cc",
