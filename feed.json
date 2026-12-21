@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:47:13Z",
+ "generatedAt": "2026-12-21T23:02:16Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-21T20:25:15Z"
+    "newest": "2026-12-21T22:37:51Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "a83cfbf7b043",
+   "source": "ncnewsline",
+   "title": "How musicians, artists and one nonprofit shaped NC’s youth vote in ’26",
+   "url": "https://ncnewsline.com/2026/12/21/how-musicians-artists-and-one-nonprofit-shaped-ncs-youth-vote-in-26/",
+   "published": "2026-12-21T22:37:51Z",
+   "summary": "Young voter turnout in North Carolina increased during the 2026 midterm elections, with participation among registered voters ages 18-25 up by 9 percentage points from 2022, according to a new report from the Southern Coalition for Social Justice. That increase happened in part…"
+  },
   {
    "id": "49077faade49",
    "source": "ncnewsline",
@@ -1110,14 +1118,6 @@
    "url": "https://www.carolinajournal.com/womack-discusses-religion-policy-pending-charge/",
    "published": "2026-11-16T09:00:00Z",
    "summary": "Mecklenburg margin delivered the district over incumbent Tim Moore. Womack's felony rental-car case remains pending. The post Womack discusses religion, policy, pending charge appeared first on Carolina Journal ."
-  },
-  {
-   "id": "d4a2d6c8e18f",
-   "source": "ncnewsline",
-   "title": "Oklahoma law enforcement offers hard lessons as NC weighs cannabis legalization recommendations",
-   "url": "https://ncnewsline.com/2026/11/13/oklahoma-law-enforcement-offers-hard-lessons-as-nc-weighs-cannabis-legalization-recommendations/",
-   "published": "2026-11-13T21:00:24Z",
-   "summary": "Lt. Col. Mitch Smith with the Oklahoma Bureau of Narcotics and Dangerous Drugs says there have been many unintended consequences in the eight years since the Sooner state voted to legalize medical marijuana. Smith, director of the bureau’s marijuana enforcement unit, said North…"
   },
   {
    "id": "a7daf197d349",
