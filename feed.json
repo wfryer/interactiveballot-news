@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:02:13Z",
+ "generatedAt": "2026-12-21T14:32:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 29,
+    "itemCount": 27,
     "newest": "2026-12-17T14:41:22Z"
    }
   },
@@ -1416,22 +1416,6 @@
    "url": "https://www.carolinajournal.com/meet-the-likely-new-members-of-ncs-congressional-delegation/",
    "published": "2026-11-06T15:10:25Z",
    "summary": "If initial results hold, the six new Democrats would move the Democratic portion of the NC congressional delegation to 10 of the 14 seats. The post Meet the likely new members of NC’s congressional delegation appeared first on Carolina Journal ."
-  },
-  {
-   "id": "4299580a2cbc",
-   "source": "wfae",
-   "title": "Charlotte mayor proposes I-77 toll lanes group to oversee promised community benefits",
-   "url": "https://www.wfae.org/politics/2026-11-06/charlotte-mayor-proposes-i-77-toll-lanes-group-to-oversee-promised-community-benefits",
-   "published": "2026-11-06T14:31:21Z",
-   "summary": "Charlotte Mayor Rob Harrington is proposing a new Interstate 77 toll lanes working group to help ensure west Charlotte receives $300 million in community benefits promised by the N.C. Department of Transportation.On Thursday, the department also provided details on how the $300…"
-  },
-  {
-   "id": "c719eb90d9db",
-   "source": "wfae",
-   "title": "Tillis calls for Trump to remove Hegseth before leaving Senate",
-   "url": "https://www.wfae.org/politics/2026-11-06/tillis-calls-for-trump-to-remove-hegseth-before-leaving-senate",
-   "published": "2026-11-06T14:29:34Z",
-   "summary": "Former Gov. Roy Cooper defeated Michael Whatley in North Carolina’s U.S. Senate race, but Republican Sen. Thom Tillis will continue serving until January.Tillis has been critical of Defense Secretary Pete Hegseth. In an interview with CNN the day after the election, Tillis said…"
   }
  ]
 }
