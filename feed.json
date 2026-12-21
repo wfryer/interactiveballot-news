@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:47:13Z",
+ "generatedAt": "2026-12-21T07:17:29Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -29,8 +29,8 @@
    "about": "https://www.commoncause.org/north-carolina/about-us/",
    "status": {
     "state": "ok",
-    "itemCount": 0,
-    "newest": null
+    "itemCount": 1,
+    "newest": "2026-12-21T07:17:29Z"
    }
   },
   {
@@ -224,6 +224,15 @@
   }
  ],
  "items": [
+  {
+   "id": "b149806966bb",
+   "source": "commoncause",
+   "title": "5 things to know about a wild summer in North Carolina politics",
+   "url": "https://www.commoncause.org/north-carolina/articles/wild_summer_in_nc_politics/",
+   "published": "2026-12-21T07:17:29Z",
+   "summary": "",
+   "dateApprox": true
+  },
   {
    "id": "90de32f39512",
    "source": "ncnewsline",
