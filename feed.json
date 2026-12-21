@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T07:32:15Z",
+ "generatedAt": "2026-12-21T14:02:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -89,8 +89,8 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 30,
-    "newest": "2026-12-18T18:17:40Z"
+    "itemCount": 31,
+    "newest": "2026-12-21T10:00:00Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "7770a3cd0261",
+   "source": "wunc",
+   "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+   "url": "https://www.wunc.org/2026-12-21/monumental-midterm-leaves-lessons-questions-heading-into-presidential-election",
+   "published": "2026-12-21T10:00:00Z",
+   "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest."
+  },
   {
    "id": "90de32f39512",
    "source": "ncnewsline",
