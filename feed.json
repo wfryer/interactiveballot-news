@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:17:12Z",
+ "generatedAt": "2026-12-22T19:17:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,8 +119,8 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 17,
-    "newest": "2026-12-22T15:46:41Z"
+    "itemCount": 18,
+    "newest": "2026-12-22T19:08:46Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "31c7d990d922",
+   "source": "cardinalpine",
+   "title": "NC House Democrats’ return raises hopes for school funding",
+   "url": "https://cardinalpine.com/news/education/school-funding-hopeful-nc-house-democrats/",
+   "published": "2026-12-22T19:08:46Z",
+   "summary": "With Democrats set to take control of the North Carolina House, an Edgecombe County teacher who juggles two grade levels is hoping for a change in school funding. The post NC House Democrats’ return raises hopes for school funding appeared first on Cardinal & Pine ."
+  },
   {
    "id": "7dbad0fba171",
    "source": "cardinalpine",
