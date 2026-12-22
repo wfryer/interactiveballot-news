@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T10:02:12Z",
+ "generatedAt": "2026-12-22T12:02:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-21T22:37:51Z"
+    "newest": "2026-12-22T11:30:49Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "3ea9455deda9",
+   "source": "ncnewsline",
+   "title": "Commentary: Don’t make marginalized North Carolinians pay for a fight they didn’t start",
+   "url": "https://ncnewsline.com/2026/12/22/dont-make-marginalized-north-carolinians-pay-for-a-fight-they-didnt-start/",
+   "published": "2026-12-22T11:30:49Z",
+   "summary": "Democrats had a historic election year in North Carolina, putting them in position to enact change. This gives me hope, but it’s worth reminding incoming lawmakers that change must be thoughtful, and it must be precise. For example, lawmakers in nearby states have pursued…"
+  },
   {
    "id": "1747b3c87022",
    "source": "wfae",
@@ -1086,14 +1094,6 @@
    "url": "https://www.carolinajournal.com/asheville-mayor-elect-dsa-aligned-on-past-endorsements-policy-pledges/",
    "published": "2026-11-16T18:48:32Z",
    "summary": "Roney did not respond to Carolina Journal's multiple requests for an interview about her relationship with the DSA and her priorities as mayor. The post Asheville mayor-elect, DSA aligned on past endorsements, policy pledges appeared first on Carolina Journal ."
-  },
-  {
-   "id": "b4656ea725ab",
-   "source": "ncnewsline",
-   "title": "Who will be the NC Senate’s next leader and money man?",
-   "url": "https://ncnewsline.com/2026/11/16/nc-legislature/",
-   "published": "2026-11-16T17:00:01Z",
-   "summary": "An election that only 50 North Carolinians will get to vote in will be hugely consequential for what happens in state government for the next two years. Senate Republicans, who seem likely to hold onto a slim one-vote majority in 2027, will decide soon which person they’re going…"
   },
   {
    "id": "da3cde1fadac",
