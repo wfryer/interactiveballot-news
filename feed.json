@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:02:16Z",
+ "generatedAt": "2026-12-22T00:32:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -58,9 +58,10 @@
    "description": "Independent nonprofit newsroom based in Raleigh. It describes its work as in-depth, investigative reporting in a nonprofit, nonpartisan setting, and has staff dedicated to election coverage. Only posts that mention elections or voting are shown here.",
    "homepage": "https://carolinapublicpress.org",
    "status": {
-    "state": "ok",
+    "state": "error",
     "itemCount": 5,
-    "newest": "2026-12-04T15:31:09Z"
+    "newest": "2026-12-04T15:31:09Z",
+    "error": "https://carolinapublicpress.org/feed/: HTTPError: HTTP Error 403: Forbidden"
    }
   },
   {
