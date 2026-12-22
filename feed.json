@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:47:15Z",
+ "generatedAt": "2026-12-22T17:47:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -13,8 +13,8 @@
    "about": "https://www.ncsbe.gov/about",
    "status": {
     "state": "ok",
-    "itemCount": 9,
-    "newest": "2026-12-10T12:00:00Z"
+    "itemCount": 10,
+    "newest": "2026-12-22T12:00:00Z"
    }
   },
   {
@@ -231,6 +231,15 @@
    "url": "https://cardinalpine.com/news/jen-wiles-general-assembly/",
    "published": "2026-12-22T15:46:41Z",
    "summary": "Jen Wiles has always hated voting in unopposed elections. So when it came time to find someone to take on her state representative, seven-term Republican Donny Lambeth, Wiles said her group chat of politically active Forsyth County women started pointing fingers at one another…"
+  },
+  {
+   "id": "b0edf636e5ca",
+   "source": "ncsbe",
+   "title": "Counties Complete Post-Election Task of Sorting Ballots into Precincts",
+   "url": "https://www.ncsbe.gov/news/press-releases/2026/12/22/counties-complete-post-election-task-sorting-ballots-precincts",
+   "published": "2026-12-22T12:00:00Z",
+   "summary": "",
+   "dateOnly": true
   },
   {
    "id": "3ea9455deda9",
