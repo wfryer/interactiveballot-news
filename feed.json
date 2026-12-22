@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T01:45:47Z",
+ "generatedAt": "2026-12-22T02:17:15Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -43,9 +43,10 @@
    "description": "Statewide nonprofit news outlet, an affiliate of States Newsroom. It describes itself as nonpartisan and publishes both news reporting and commentary. Only posts that mention elections or voting are shown here. Stories republished from the national States Newsroom wire are left out, so this feed stays focused on North Carolina.",
    "homepage": "https://ncnewsline.com",
    "status": {
-    "state": "ok",
+    "state": "error",
     "itemCount": 40,
-    "newest": "2026-12-21T22:37:51Z"
+    "newest": "2026-12-21T22:37:51Z",
+    "error": "https://ncnewsline.com/feed/: HTTPError: HTTP Error 403: Forbidden"
    }
   },
   {
