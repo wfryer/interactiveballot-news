@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T15:47:13Z",
+ "generatedAt": "2026-12-23T17:32:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,8 +74,8 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 30,
-    "newest": "2026-12-23T13:29:07Z"
+    "itemCount": 31,
+    "newest": "2026-12-23T17:17:41Z"
    }
   },
   {
@@ -89,8 +89,8 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 35,
-    "newest": "2026-12-22T10:00:00Z"
+    "itemCount": 36,
+    "newest": "2026-12-23T17:17:41Z"
    }
   },
   {
@@ -224,6 +224,22 @@
   }
  ],
  "items": [
+  {
+   "id": "f13973a31379",
+   "source": "wfae",
+   "title": "What happens if Gov. Stein vetoes a last-minute bill opposed by nudists, some Democrats?",
+   "url": "https://www.wfae.org/2026-12-23/josh-stein-veto-criminal-laws-bill-lame-duck",
+   "published": "2026-12-23T17:17:41Z",
+   "summary": "Gov. Josh Stein now has up to 30 days to sign or veto a criminal laws bill, House Bill 308. If he decides to veto the bill — which most Democrats in the House and Senate voted against — the timing will dictate which legislators decide on an override."
+  },
+  {
+   "id": "4c3e66d79522",
+   "source": "wunc",
+   "title": "What happens if Gov. Stein vetoes a last-minute bill opposed by nudists, some Democrats?",
+   "url": "https://www.wunc.org/politics/2026-12-23/josh-stein-veto-criminal-laws-bill-lame-duck",
+   "published": "2026-12-23T17:17:41Z",
+   "summary": "Gov. Josh Stein now has up to 30 days to sign or veto a criminal laws bill, House Bill 308. If he decides to veto the bill — which most Democrats in the House and Senate voted against — the timing will dictate which legislators decide on an override."
+  },
   {
    "id": "f3a6a2daa132",
    "source": "wfae",
