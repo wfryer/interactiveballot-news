@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:17:29Z",
+ "generatedAt": "2026-12-23T13:32:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,8 +74,8 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 29,
-    "newest": "2026-12-23T10:08:00Z"
+    "itemCount": 30,
+    "newest": "2026-12-23T13:29:07Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "f3a6a2daa132",
+   "source": "wfae",
+   "title": "Charlotte City Council advances car-centric development near airport in 6-4 vote",
+   "url": "https://www.wfae.org/politics/2026-12-23/charlotte-city-council-advances-car-centric-development-near-airport-in-6-4-vote",
+   "published": "2026-12-23T13:29:07Z",
+   "summary": "The Charlotte City Council voted 6-4 Monday to advance plans for a commercial district near the entrance to Charlotte Douglas International Airport.The development would include hotels, offices, shops, restaurants and numerous drive-thrus.Council member Kimberly Owens opposed…"
+  },
   {
    "id": "44ae0e0fc944",
    "source": "wfae",
