@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:32:14Z",
+ "generatedAt": "2026-12-24T10:02:28Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 36,
+    "itemCount": 34,
     "newest": "2026-12-23T17:17:41Z"
    }
   },
@@ -1473,22 +1473,6 @@
    "url": "https://www.wfae.org/politics/2026-11-09/sen-tillis-would-push-for-an-independent-authority-to-oversee-clt-if-city-doesnt-approve-lease",
    "published": "2026-11-09T12:34:43Z",
    "summary": "Charlotte City Council is expected to vote Monday on a new 10-year airline use and lease agreement for Charlotte Douglas International Airport that would support more than $20 billion in airport improvements and development."
-  },
-  {
-   "id": "66771f365b67",
-   "source": "wunc",
-   "title": "Congress is coming back to Washington. Here's what to expect",
-   "url": "https://www.wunc.org/2026-11-09/congress-is-coming-back-to-washington-heres-what-to-expect",
-   "published": "2026-11-09T10:00:00Z",
-   "summary": "Lawmakers are coming back to Washington this week after the midterm elections. Republicans plan to finish work on several outstanding issues before Democrats take control of Congress in January."
-  },
-  {
-   "id": "428d4120b435",
-   "source": "wunc",
-   "title": "Congress is coming back to Washington. Here's what to expect",
-   "url": "https://www.wunc.org/politics/2026-11-09/congress-is-coming-back-to-washington-heres-what-to-expect",
-   "published": "2026-11-09T10:00:00Z",
-   "summary": "Lawmakers are coming back to Washington this week after the midterm elections. Republicans plan to finish work on several outstanding issues before Democrats take control of Congress in January."
   }
  ]
 }
