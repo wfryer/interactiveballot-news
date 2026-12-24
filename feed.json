@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:02:11Z",
+ "generatedAt": "2026-12-24T19:32:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 30,
+    "itemCount": 29,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -1433,14 +1433,6 @@
    "url": "https://www.wfae.org/2026-11-09/democrat-sydney-batch-nc-senate-more-bipartisan-election",
    "published": "2026-11-09T20:50:37Z",
    "summary": "Sen. Sydney Batch, D-Wake, says the close partisan split after last week's election will stop Republicans from passing bills with no input from Democrats. She spoke with WUNC News on Monday."
-  },
-  {
-   "id": "4e78e8d407b5",
-   "source": "wfae",
-   "title": "Voter turnout in blue Mecklenburg improves, but Democrats still have room to grow",
-   "url": "https://www.wfae.org/politics/2026-11-09/voter-turnout-in-blue-mecklenburg-improves-but-democrats-still-have-room-to-grow",
-   "published": "2026-11-09T19:21:57Z",
-   "summary": "Turnout in Mecklenburg County was 45% in the 2022 midterms, compared with 52% this year."
   }
  ]
 }
