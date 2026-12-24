@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:32:11Z",
+ "generatedAt": "2026-12-24T00:32:14Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,8 +74,8 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 31,
-    "newest": "2026-12-23T17:17:41Z"
+    "itemCount": 32,
+    "newest": "2026-12-24T00:19:06Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "3d287f147a21",
+   "source": "wfae",
+   "title": "Winthrop Poll finds political differences straining friendships and family relationships",
+   "url": "https://www.wfae.org/politics/2026-12-23/winthrop-poll-finds-political-differences-straining-friendships-and-family-relationships",
+   "published": "2026-12-24T00:19:06Z",
+   "summary": "A new Winthrop Poll suggests political differences are straining relationships across the country as families gather for the holidays.Nearly four in 10 Americans say they have distanced themselves from friends because of politics. About one-third say they have done the same with…"
+  },
   {
    "id": "f13973a31379",
    "source": "wfae",
