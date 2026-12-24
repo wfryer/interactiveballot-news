@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:32:11Z",
+ "generatedAt": "2026-12-24T21:02:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 29,
+    "itemCount": 28,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 34,
+    "itemCount": 33,
     "newest": "2026-12-23T17:17:41Z"
    }
   },
@@ -1417,22 +1417,6 @@
    "url": "https://www.wunc.org/2026-11-10/the-democratic-party-gained-power-across-the-country-in-the-midterms-now-what",
    "published": "2026-11-10T10:00:00Z",
    "summary": "Voters handed Democrats the keys to power across the country and expect them to drive in a different direction. Party leaders are now trying to figure out which way to go."
-  },
-  {
-   "id": "c9884b12c017",
-   "source": "wunc",
-   "title": "Top Democrat says NC Senate will be more bipartisan regardless of final race outcome",
-   "url": "https://www.wunc.org/politics/2026-11-09/democrat-sydney-batch-nc-senate-more-bipartisan-election",
-   "published": "2026-11-09T20:50:37Z",
-   "summary": "Sen. Sydney Batch, D-Wake, says the close partisan split after last week's election will stop Republicans from passing bills with no input from Democrats. She spoke with WUNC News on Monday."
-  },
-  {
-   "id": "0f011783e44d",
-   "source": "wfae",
-   "title": "Top Democrat says NC Senate will be more bipartisan regardless of final race outcome",
-   "url": "https://www.wfae.org/2026-11-09/democrat-sydney-batch-nc-senate-more-bipartisan-election",
-   "published": "2026-11-09T20:50:37Z",
-   "summary": "Sen. Sydney Batch, D-Wake, says the close partisan split after last week's election will stop Republicans from passing bills with no input from Democrats. She spoke with WUNC News on Monday."
   }
  ]
 }
