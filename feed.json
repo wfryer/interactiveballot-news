@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:47:11Z",
+ "generatedAt": "2026-12-24T14:59:42Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 16,
+    "itemCount": 15,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1457,14 +1457,6 @@
    "url": "https://cardinalpine.com/news/north-carolina-elections-still-being-counted/",
    "published": "2026-11-09T17:32:51Z",
    "summary": "A look at the North Carolina elections that still haven't been called. Plus: Bentonville's fall festival. The post A North Carolina election denier, facing defeat, demands ‘election observers’ appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "2602a584b363",
-   "source": "carolinajournal",
-   "title": "Rockingham Co., Kevin Berger file new motion to dismiss Page lawsuit",
-   "url": "https://www.carolinajournal.com/rockingham-co-kevin-berger-file-new-motion-to-dismiss-page-lawsuit/",
-   "published": "2026-11-09T14:56:54Z",
-   "summary": "Rockingham County and county commissioner Kevin Berger have filed a new motion to dismiss a lawsuit from outgoing Sheriff Sam Page. Page defeated Berger’s father in a state Senate primary this spring and won election to the state Senate last week. The post Rockingham Co., Kevin…"
   }
  ]
 }
