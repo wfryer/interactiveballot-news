@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:02:12Z",
+ "generatedAt": "2026-12-25T11:02:14Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -119,7 +119,7 @@
    "homepage": "https://cardinalpine.com",
    "status": {
     "state": "ok",
-    "itemCount": 17,
+    "itemCount": 16,
     "newest": "2026-12-22T19:08:46Z"
    }
   },
@@ -1377,14 +1377,6 @@
    "url": "https://www.wunc.org/2026-11-10/why-did-californias-billionaire-tax-fail-to-surf-the-blue-wave",
    "published": "2026-11-10T11:30:00Z",
    "summary": "Two economists debate what California's vote on Prop 40 means for the wealth tax movement."
-  },
-  {
-   "id": "4038886e87af",
-   "source": "cardinalpine",
-   "title": "Democrats’ wins in North Carolina could put PFAS pollution back in spotlight",
-   "url": "https://cardinalpine.com/news/environment/democrats-north-carolina-pfas-pollution/",
-   "published": "2026-11-10T11:00:00Z",
-   "summary": "Here's what Democrats' election wins could mean for PFAS, or \"forever chemicals,\" in North Carolina. The post Democrats’ wins in North Carolina could put PFAS pollution back in spotlight appeared first on Cardinal & Pine ."
   }
  ]
 }
