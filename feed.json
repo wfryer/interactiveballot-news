@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:02:12Z",
+ "generatedAt": "2026-12-25T14:02:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 28,
+    "itemCount": 27,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -1344,14 +1344,6 @@
    "url": "https://www.wfae.org/2026-11-10/with-provisional-ballots-counted-dems-poised-to-pick-up-yet-another-n-c-congressional-seat-their-11th",
    "published": "2026-11-11T00:18:53Z",
    "summary": "In North Carolina's Third Congressional District, Democrat Raymond Smith took a small lead over U.S. Rep. Greg Murphy. Republicans' stronghold on the district was weakened as part of redistricting."
-  },
-  {
-   "id": "b1745128c336",
-   "source": "wfae",
-   "title": "How election upsets and seat flips could impact the balance of power in Raleigh and Washington",
-   "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-11-09/how-election-upsets-and-seat-flips-could-impact-the-balance-of-power-in-raleigh-and-washington",
-   "published": "2026-11-10T14:00:00Z",
-   "summary": "The results of the midterms are still reverberating with members of both parties trying to figure out their next moves. Democrats will now control both houses of Congress and the state House in North Carolina. We discuss how this will impact the balance of power and leadership."
   }
  ]
 }
