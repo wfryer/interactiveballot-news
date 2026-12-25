@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:02:14Z",
+ "generatedAt": "2026-12-25T11:17:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-22T11:30:49Z"
+    "newest": "2026-12-25T11:05:39Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "1d72b8e23e63",
+   "source": "ncnewsline",
+   "title": "Best of 2026: A tale of two farmers: Ager, Balkcom compete for NC-11 seat",
+   "url": "https://ncnewsline.com/2026/12/25/a-tale-of-two-farmers-ager-balkcom-compete-for-nc-11-seat-2/",
+   "published": "2026-12-25T11:05:39Z",
+   "summary": "The contest could play a pivotal role in the control of the U.S. House."
+  },
   {
    "id": "3d287f147a21",
    "source": "wfae",
@@ -1151,14 +1159,6 @@
    "url": "https://www.wfae.org/2026-11-16/election-recounts-scheduled-this-week-in-nc-congressional-legislative-races",
    "published": "2026-11-16T22:14:44Z",
    "summary": "Election recounts will get under way starting Tuesday in more than 20 counties across North Carolina. The recounts include close races for Congress and state legislature, but some eligible candidates aren't asking for them."
-  },
-  {
-   "id": "4de9d506dd51",
-   "source": "ncnewsline",
-   "title": "Commentary: NC GOP leaders kneecap state and local government on their way out the door",
-   "url": "https://ncnewsline.com/2026/11/16/nc-gop-leaders-kneecap-state-and-local-government-on-their-way-out-the-door/",
-   "published": "2026-11-16T20:35:20Z",
-   "summary": "While the magnitude of recent Democratic gains in North Carolina state legislative races ended up being much larger than what even many optimistic partisans had predicted and hoped for, the general trend was not, in the end, surprising. Ever since primary voters sent veteran…"
   },
   {
    "id": "2fb28b9fb422",
