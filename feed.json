@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T00:28:12Z",
+ "generatedAt": "2026-12-26T13:38:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 26,
+    "itemCount": 25,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -1320,14 +1320,6 @@
    "url": "https://www.carolinajournal.com/nc-voters-reject-9-of-11-county-sales-tax-referendums/",
    "published": "2026-11-11T17:00:00Z",
    "summary": "North Carolina retailers paid more than $283 million in credit card swipe fees on sales taxes they collected in 2024. The post NC voters reject 9 of 11 county sales tax referendums appeared first on Carolina Journal ."
-  },
-  {
-   "id": "baa2501c26b8",
-   "source": "wfae",
-   "title": "Mark Robinson, wife file for Chapter 13 bankruptcy protection",
-   "url": "https://www.wfae.org/politics/2026-11-11/mark-robinson-wife-file-for-chapter-13-bankruptcy-protection",
-   "published": "2026-11-11T13:36:01Z",
-   "summary": "Former North Carolina Lt. Gov. Mark Robinson and his wife have filed for Chapter 13 bankruptcy protection, a process that allows debtors to reorganize their finances while retaining some assets.WRAL reported that the couple listed less than $800 in bank accounts and nearly…"
   }
  ]
 }
