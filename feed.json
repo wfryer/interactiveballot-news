@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:38:07Z",
+ "generatedAt": "2026-12-26T17:02:17Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 15,
+    "itemCount": 14,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1312,14 +1312,6 @@
    "url": "https://www.wunc.org/politics/2026-11-11/nc-legislature-has-a-lame-duck-session-next-week-the-agenda-is-a-mystery",
    "published": "2026-11-11T17:42:26Z",
    "summary": "The state legislature is scheduled to return to Raleigh next week, but no one seems to know what's on the agenda, when votes will take place, or how long it will last."
-  },
-  {
-   "id": "a4f6063f7759",
-   "source": "carolinajournal",
-   "title": "NC voters reject 9 of 11 county sales tax referendums",
-   "url": "https://www.carolinajournal.com/nc-voters-reject-9-of-11-county-sales-tax-referendums/",
-   "published": "2026-11-11T17:00:00Z",
-   "summary": "North Carolina retailers paid more than $283 million in credit card swipe fees on sales taxes they collected in 2024. The post NC voters reject 9 of 11 county sales tax referendums appeared first on Carolina Journal ."
   }
  ]
 }
