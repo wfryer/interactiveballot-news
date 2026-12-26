@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:02:17Z",
+ "generatedAt": "2026-12-26T17:47:22Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 26,
+    "itemCount": 25,
     "newest": "2026-12-23T17:17:41Z"
    }
   },
@@ -1304,14 +1304,6 @@
    "url": "https://www.wfae.org/2026-11-11/elon-university-poll-nc-attitudes-impeachment-2028-presidency",
    "published": "2026-11-11T21:27:34Z",
    "summary": "A recent poll from Elon University found a large number of North Carolinians could favor impeachments in the White House. Survey respondents also shared who they'd want to see run for president in 2028."
-  },
-  {
-   "id": "224a17729f53",
-   "source": "wunc",
-   "title": "NC legislature has a lame-duck session next week. The agenda is a mystery.",
-   "url": "https://www.wunc.org/politics/2026-11-11/nc-legislature-has-a-lame-duck-session-next-week-the-agenda-is-a-mystery",
-   "published": "2026-11-11T17:42:26Z",
-   "summary": "The state legislature is scheduled to return to Raleigh next week, but no one seems to know what's on the agenda, when votes will take place, or how long it will last."
   }
  ]
 }
