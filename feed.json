@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:32:11Z",
+ "generatedAt": "2026-12-26T21:47:29Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 14,
+    "itemCount": 13,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1288,14 +1288,6 @@
    "url": "https://www.wunc.org/politics/2026-11-12/a-blue-wave-helped-offset-for-now-a-falling-tally-of-black-members-in-the-u-s-house",
    "published": "2026-11-12T10:00:00Z",
    "summary": "A Supreme Court ruling that further weakened the Voting Rights Act paved the way for a record drop in Black representation in Congress. But a midterm blue wave helped hold off such a decline for now."
-  },
-  {
-   "id": "136b27187e3e",
-   "source": "carolinajournal",
-   "title": "Greg Murphy concedes in NC-3",
-   "url": "https://www.carolinajournal.com/greg-murphy-concedes-in-nc-3/",
-   "published": "2026-11-11T21:36:06Z",
-   "summary": "Murphy concedes NC-3 to Raymond Smith after provisional ballots erase his 233-vote Election Night lead. Smith leads by 293 in unofficial totals. The post Greg Murphy concedes in NC-3 appeared first on Carolina Journal ."
   }
  ]
 }
