@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T10:02:12Z",
+ "generatedAt": "2026-12-27T14:17:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 13,
+    "itemCount": 12,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1264,14 +1264,6 @@
    "url": "https://carolinapublicpress.org/83025/still-counting-votes-some-nc-contests-have-flipped-and-others-remain-too-close-to-call/",
    "published": "2026-11-12T14:24:49Z",
    "summary": "NC county boards of election will conduct canvass of votes on Nov. 13, after which protests or recount requests could still delay results. Still counting votes. Some NC contests have flipped and others remain too close to call. is a story from Carolina Public Press , an…"
-  },
-  {
-   "id": "fe85a3383ef7",
-   "source": "carolinajournal",
-   "title": "4 NC congressional, 6 legislative races in recount territory",
-   "url": "https://www.carolinajournal.com/4-nc-congressional-6-legislative-races-in-recount-territory/",
-   "published": "2026-11-12T14:11:30Z",
-   "summary": "Four US House races and six North Carolina legislative races remained close enough for potential recounts after county election officials counted provisional ballots Tuesday, according to unofficial State Board of Elections results. The post 4 NC congressional, 6 legislative…"
   }
  ]
 }
