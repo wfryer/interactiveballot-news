@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T17:17:13Z",
+ "generatedAt": "2026-12-27T19:02:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 12,
+    "itemCount": 11,
     "newest": "2026-12-18T19:34:03Z"
    }
   },
@@ -1248,14 +1248,6 @@
    "published": "2026-11-13T12:00:00Z",
    "summary": "",
    "dateOnly": true
-  },
-  {
-   "id": "0f346b431168",
-   "source": "carolinajournal",
-   "title": "Democrats complain ad rate dispute with FCC could extend into 2028",
-   "url": "https://www.carolinajournal.com/democrats-complain-ad-rate-dispute-with-fcc-could-extend-into-2028/",
-   "published": "2026-11-12T19:00:00Z",
-   "summary": "A broadcast election ad rate dispute pitting four Democratic candidates against the Federal Communications Commission could extend into the 2028 election cycle. Lawyers representing the Democrats delivered that warning this week in a US Supreme Court filing. The post Democrats…"
   }
  ]
 }
