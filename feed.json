@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:32:22Z",
+ "generatedAt": "2026-12-27T14:47:11Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -89,8 +89,8 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 23,
-    "newest": "2026-12-23T17:17:41Z"
+    "itemCount": 24,
+    "newest": "2026-12-27T07:31:29Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "73a0641cfabc",
+   "source": "wunc",
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "url": "https://www.wunc.org/2026-12-27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts",
+   "published": "2026-12-27T07:31:29Z",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule."
+  },
   {
    "id": "1d72b8e23e63",
    "source": "ncnewsline",
