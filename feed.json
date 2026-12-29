@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:32:13Z",
+ "generatedAt": "2026-12-29T22:17:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,8 +104,8 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 10,
-    "newest": "2026-12-18T19:34:03Z"
+    "itemCount": 11,
+    "newest": "2026-12-29T09:09:00Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "7c1a87c87bec",
+   "source": "carolinajournal",
+   "title": "Mecklenburg takes prominent role in new NC House leadership",
+   "url": "https://www.carolinajournal.com/mecklenburg-takes-prominent-role-in-new-nc-house-leadership/",
+   "published": "2026-12-29T09:09:00Z",
+   "summary": "Five Mecklenburg County lawmakers have secured leadership posts in the incoming Democratic House, including majority leader and Rules Committee chair. The post Mecklenburg takes prominent role in new NC House leadership appeared first on Carolina Journal ."
+  },
   {
    "id": "73a0641cfabc",
    "source": "wunc",
