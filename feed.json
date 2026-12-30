@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T22:17:13Z",
+ "generatedAt": "2026-12-30T11:17:17Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-25T11:05:39Z"
+    "newest": "2026-12-30T11:05:41Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "91dfa26750a1",
+   "source": "ncnewsline",
+   "title": "Best of 2026: NC auditor’s office liaison invoked state GOP wishes in some county early voting plans",
+   "url": "https://ncnewsline.com/2026/12/30/nc-auditors-office-liaison-invoked-state-gop-wishes-in-some-county-early-voting-plans-2/",
+   "published": "2026-12-30T11:05:41Z",
+   "summary": "During the holidays, we’re featuring our reporters’ favorite stories of 2026. This one, from August, is by Lynn Bonner, who writes: This story details the work of state Auditor Dave Boliek’s office to direct county early voting schedules. It is based on texts and email between…"
+  },
   {
    "id": "7c1a87c87bec",
    "source": "carolinajournal",
@@ -1135,14 +1143,6 @@
    "url": "https://ncnewsline.com/2026/11/17/north-carolina-democratic-party-chair-anderson-clayton-looks-ahead-to-2028/",
    "published": "2026-11-17T18:00:13Z",
    "summary": "Days after the election, Anderson Clayton was in Denver for a post-midterm conference where party strategists were celebrating the Nov. 3rd outcomes and looking ahead to 2028. Clayton told the conference, hosted by Majority Democrats, that the midterm victories delivered two…"
-  },
-  {
-   "id": "a3f7816249ab",
-   "source": "ncnewsline",
-   "title": "NC House Dems elect Reives, Butler to 2027 leadership roles",
-   "url": "https://ncnewsline.com/2026/11/17/nc-house-dems-elect-reives-butler-to-2027-leadership-roles/",
-   "published": "2026-11-17T16:32:44Z",
-   "summary": "The full state House of Representatives will vote on key leadership positions on Jan. 13 when lawmakers come to Raleigh for the 2027 session."
   },
   {
    "id": "10d79ede17d8",
