@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:17:17Z",
+ "generatedAt": "2026-12-31T09:02:24Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 11,
+    "itemCount": 10,
     "newest": "2026-12-29T09:09:00Z"
    }
   },
@@ -1223,14 +1223,6 @@
    "url": "https://www.wfae.org/politics/2026-11-16/democrats-n-c-gains-may-last-beyond-2026",
    "published": "2026-11-16T15:07:38Z",
    "summary": "Were North Carolina Democrats’ midterm gains part of a national wave or a sign of a lasting shift? In this week’s Inside Politics, WFAE’s Steve Harrison examines the state’s changing electorate and what it could mean for future elections. Plus, a Charlotte airport lease vote…"
-  },
-  {
-   "id": "d97eb2e96720",
-   "source": "carolinajournal",
-   "title": "Womack discusses religion, policy, pending charge",
-   "url": "https://www.carolinajournal.com/womack-discusses-religion-policy-pending-charge/",
-   "published": "2026-11-16T09:00:00Z",
-   "summary": "Mecklenburg margin delivered the district over incumbent Tim Moore. Womack's felony rental-car case remains pending. The post Womack discusses religion, policy, pending charge appeared first on Carolina Journal ."
   }
  ]
 }
