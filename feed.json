@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:32:30Z",
+ "generatedAt": "2026-12-31T22:17:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 22,
+    "itemCount": 21,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 23,
+    "itemCount": 22,
     "newest": "2026-12-27T07:31:29Z"
    }
   },
@@ -1167,22 +1167,6 @@
    "url": "https://carolinapublicpress.org/83069/recounts-on-tap-in-several-nc-election-contests/",
    "published": "2026-11-16T23:19:06Z",
    "summary": "Canvass flips Macon referendum but outcome of most races remains unchanged. Several protests could also affect final results in NC. Recounts on tap in several NC election contests is a story from Carolina Public Press , an award-winning independent newsroom. Our breakthrough…"
-  },
-  {
-   "id": "cdfec1e0adcc",
-   "source": "wunc",
-   "title": "Election recounts scheduled this week in NC congressional, legislative races",
-   "url": "https://www.wunc.org/politics/2026-11-16/election-recounts-scheduled-this-week-in-nc-congressional-legislative-races",
-   "published": "2026-11-16T22:14:44Z",
-   "summary": "Election recounts will get under way starting Tuesday in more than 20 counties across North Carolina. The recounts include close races for Congress and state legislature, but some eligible candidates aren't asking for them."
-  },
-  {
-   "id": "02b496083aa6",
-   "source": "wfae",
-   "title": "Election recounts scheduled this week in NC congressional, legislative races",
-   "url": "https://www.wfae.org/2026-11-16/election-recounts-scheduled-this-week-in-nc-congressional-legislative-races",
-   "published": "2026-11-16T22:14:44Z",
-   "summary": "Election recounts will get under way starting Tuesday in more than 20 counties across North Carolina. The recounts include close races for Congress and state legislature, but some eligible candidates aren't asking for them."
   }
  ]
 }
