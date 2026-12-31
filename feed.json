@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:02:12Z",
+ "generatedAt": "2026-12-31T19:32:30Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 23,
+    "itemCount": 22,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -89,7 +89,7 @@
    "homepage": "https://www.wunc.org",
    "status": {
     "state": "ok",
-    "itemCount": 24,
+    "itemCount": 23,
     "newest": "2026-12-27T07:31:29Z"
    }
   },
@@ -1183,22 +1183,6 @@
    "url": "https://www.wfae.org/2026-11-16/election-recounts-scheduled-this-week-in-nc-congressional-legislative-races",
    "published": "2026-11-16T22:14:44Z",
    "summary": "Election recounts will get under way starting Tuesday in more than 20 counties across North Carolina. The recounts include close races for Congress and state legislature, but some eligible candidates aren't asking for them."
-  },
-  {
-   "id": "2fb28b9fb422",
-   "source": "wfae",
-   "title": "Virginia Foxx among several N.C. candidates seeking recounts",
-   "url": "https://www.wfae.org/2026-11-16/democrat-ashley-bell-requests-recount-in-ncs-10th-congressional-district",
-   "published": "2026-11-16T19:32:14Z",
-   "summary": "Foxx, a Republican who has held the 5th district seat since 2005, is trailing Democrat Chuck Hubbard by about 300 votes."
-  },
-  {
-   "id": "257b276c669c",
-   "source": "wunc",
-   "title": "Virginia Foxx among several N.C. candidates seeking recounts",
-   "url": "https://www.wunc.org/2026-11-16/democrat-ashley-bell-requests-recount-in-ncs-10th-congressional-district",
-   "published": "2026-11-16T19:32:14Z",
-   "summary": "Foxx, a Republican who has held the 5th district seat since 2005, is trailing Democrat Chuck Hubbard by about 300 votes."
   }
  ]
 }
