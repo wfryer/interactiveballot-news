@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:02:24Z",
+ "generatedAt": "2026-12-31T11:32:13Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -45,7 +45,7 @@
    "status": {
     "state": "ok",
     "itemCount": 40,
-    "newest": "2026-12-30T11:05:41Z"
+    "newest": "2026-12-31T11:05:12Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "5eff09b3496e",
+   "source": "ncnewsline",
+   "title": "Best of 2026: NC Muslims have spent decades building political power. What has it produced?",
+   "url": "https://ncnewsline.com/2026/12/31/north-carolina-muslims-have-spent-decades-building-political-power-what-has-it-produced-2/",
+   "published": "2026-12-31T11:05:12Z",
+   "summary": "During the holidays, we’re featuring our reporters’ favorite stories of 2026. This one, from October, is by Ahmed Jallow, who writes: I think this story is timely given the recent threats and shootings targeting Muslims across the country. I appreciated the opportunity to bring…"
+  },
   {
    "id": "91dfa26750a1",
    "source": "ncnewsline",
@@ -1135,14 +1143,6 @@
    "url": "https://www.wunc.org/politics/2026-11-17/nc-speaker-destin-hall-house-republicans",
    "published": "2026-11-17T21:47:29Z",
    "summary": "Hall pointed to a blue wave election and an \"uncontested U.S. Senate race\" as reasons for House Republicans' loss of at least 22 seats, putting the party in the minority for the first time since 2010."
-  },
-  {
-   "id": "a4a32372f79b",
-   "source": "ncnewsline",
-   "title": "North Carolina Democratic Party chair Anderson Clayton looks ahead to 2028.",
-   "url": "https://ncnewsline.com/2026/11/17/north-carolina-democratic-party-chair-anderson-clayton-looks-ahead-to-2028/",
-   "published": "2026-11-17T18:00:13Z",
-   "summary": "Days after the election, Anderson Clayton was in Denver for a post-midterm conference where party strategists were celebrating the Nov. 3rd outcomes and looking ahead to 2028. Clayton told the conference, hosted by Majority Democrats, that the midterm victories delivered two…"
   },
   {
    "id": "10d79ede17d8",
