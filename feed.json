@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:32:13Z",
+ "generatedAt": "2026-12-31T15:17:25Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 24,
+    "itemCount": 23,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -1215,14 +1215,6 @@
    "url": "https://cardinalpine.com/news/politics/lame-duck-nc-general-assembly-returns/",
    "published": "2026-11-16T15:25:59Z",
    "summary": "Shenanigans or no shenanigans? What to expect of the \"lame duck\" NC General Assembly. Plus: The NC Chinese Lantern Festival returns. The post ‘Lame duck’ NC General Assembly returns: Will there be shenanigans? appeared first on Cardinal & Pine ."
-  },
-  {
-   "id": "0bd8ffa9e619",
-   "source": "wfae",
-   "title": "Democrats’ N.C. gains may last beyond 2026",
-   "url": "https://www.wfae.org/politics/2026-11-16/democrats-n-c-gains-may-last-beyond-2026",
-   "published": "2026-11-16T15:07:38Z",
-   "summary": "Were North Carolina Democrats’ midterm gains part of a national wave or a sign of a lasting shift? In this week’s Inside Politics, WFAE’s Steve Harrison examines the state’s changing electorate and what it could mean for future elections. Plus, a Charlotte airport lease vote…"
   }
  ]
 }
