@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T16:17:09Z",
+ "generatedAt": "2026-12-31T19:02:12Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -104,7 +104,7 @@
    "homepage": "https://www.carolinajournal.com",
    "status": {
     "state": "ok",
-    "itemCount": 10,
+    "itemCount": 9,
     "newest": "2026-12-29T09:09:00Z"
    }
   },
@@ -1199,14 +1199,6 @@
    "url": "https://www.wunc.org/2026-11-16/democrat-ashley-bell-requests-recount-in-ncs-10th-congressional-district",
    "published": "2026-11-16T19:32:14Z",
    "summary": "Foxx, a Republican who has held the 5th district seat since 2005, is trailing Democrat Chuck Hubbard by about 300 votes."
-  },
-  {
-   "id": "2f602237df1f",
-   "source": "carolinajournal",
-   "title": "Asheville mayor-elect, DSA aligned on past endorsements, policy pledges",
-   "url": "https://www.carolinajournal.com/asheville-mayor-elect-dsa-aligned-on-past-endorsements-policy-pledges/",
-   "published": "2026-11-16T18:48:32Z",
-   "summary": "Roney did not respond to Carolina Journal's multiple requests for an interview about her relationship with the DSA and her priorities as mayor. The post Asheville mayor-elect, DSA aligned on past endorsements, policy pledges appeared first on Carolina Journal ."
   }
  ]
 }
