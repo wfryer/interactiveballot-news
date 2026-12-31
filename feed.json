@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T16:02:27Z",
+ "generatedAt": "2026-12-31T16:17:09Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -59,8 +59,8 @@
    "homepage": "https://carolinapublicpress.org",
    "status": {
     "state": "ok",
-    "itemCount": 4,
-    "newest": "2026-12-04T15:31:09Z"
+    "itemCount": 5,
+    "newest": "2026-12-31T16:08:08Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "df43e27e0b24",
+   "source": "carolinapublicpress",
+   "title": "Elections, stray cops and vouchers among top Carolina Public Press stories of 2026",
+   "url": "https://carolinapublicpress.org/83510/2026-carolina-public-press-top-10-stories-year-cpp/",
+   "published": "2026-12-31T16:08:08Z",
+   "summary": "Major news items of 2026 for CPP included investigative series, ongoing reporting on top issues and single articles that grabbed attention. Elections, stray cops and vouchers among top Carolina Public Press stories of 2026 is a story from Carolina Public Press , an award-winning…"
+  },
   {
    "id": "5eff09b3496e",
    "source": "ncnewsline",
