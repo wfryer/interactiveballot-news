@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:02:09Z",
+ "generatedAt": "2027-01-01T22:17:22Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -44,7 +44,7 @@
    "homepage": "https://ncnewsline.com",
    "status": {
     "state": "ok",
-    "itemCount": 40,
+    "itemCount": 39,
     "newest": "2026-12-31T11:05:12Z"
    }
   },
@@ -1111,14 +1111,6 @@
    "url": "https://ncnewsline.com/2026/11/17/no-veto-overrides-in-the-nc-house-for-now-but-gop-leader-expects-at-least-one-before-2027/",
    "published": "2026-11-17T22:45:37Z",
    "summary": "The state House Tuesday didn’t touch the four vetoed bills lingering on its calendar, teed up for override votes. House Speaker Destin Hall, R-Caldwell, told reporters Tuesday he still wants to override the vetoes, and the House will have another chance. No more votes will come…"
-  },
-  {
-   "id": "15062d613c47",
-   "source": "ncnewsline",
-   "title": "After election gains, NC Democrats and advocates push for voting rights, redistricting reforms",
-   "url": "https://ncnewsline.com/2026/11/17/after-election-gains-nc-democrats-and-advocates-push-for-voting-rights-redistricting-reforms/",
-   "published": "2026-11-17T22:02:48Z",
-   "summary": "For the first time since 2010, Democrats will control one chamber of the North Carolina General Assembly, and voting rights advocates are already pressing the incoming legislature to pass a state Voting Rights Act and establish an independent commission to draw voting districts…"
   }
  ]
 }
