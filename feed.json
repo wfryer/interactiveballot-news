@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:32:14Z",
+ "generatedAt": "2027-01-01T15:17:26Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -29,8 +29,8 @@
    "about": "https://www.commoncause.org/north-carolina/about-us/",
    "status": {
     "state": "ok",
-    "itemCount": 0,
-    "newest": null
+    "itemCount": 1,
+    "newest": "2027-01-01T15:03:54Z"
    }
   },
   {
@@ -224,6 +224,14 @@
   }
  ],
  "items": [
+  {
+   "id": "e309bfc4ca66",
+   "source": "commoncause",
+   "title": "2026 Rewind: Fired Up & Ready to Vote in North Carolina",
+   "url": "https://www.commoncause.org/north-carolina/articles/2026-rewind-fired-up-ready-to-vote-in-north-carolina/",
+   "published": "2027-01-01T15:03:54Z",
+   "summary": ""
+  },
   {
    "id": "df43e27e0b24",
    "source": "carolinapublicpress",
