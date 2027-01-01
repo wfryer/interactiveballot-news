@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:17:22Z",
+ "generatedAt": "2027-01-01T22:47:07Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -44,7 +44,7 @@
    "homepage": "https://ncnewsline.com",
    "status": {
     "state": "ok",
-    "itemCount": 39,
+    "itemCount": 38,
     "newest": "2026-12-31T11:05:12Z"
    }
   },
@@ -1103,14 +1103,6 @@
    "url": "https://ncnewsline.com/2026/11/17/handing-them-out-like-candy-nc-gop-lawmakers-give-new-jobs-to-outgoing-colleagues/",
    "published": "2026-11-18T00:30:39Z",
    "summary": "North Carolina lawmakers approved a package of appointments Tuesday, handing eight outgoing Republicans in the General Assembly jobs on public boards and other powerful positions. The appointments bill passed the Senate by a 28-17 vote. The House of Representatives approved the…"
-  },
-  {
-   "id": "fabec71113a3",
-   "source": "ncnewsline",
-   "title": "No veto overrides in the NC House for now, but GOP leader expects at least one before 2027",
-   "url": "https://ncnewsline.com/2026/11/17/no-veto-overrides-in-the-nc-house-for-now-but-gop-leader-expects-at-least-one-before-2027/",
-   "published": "2026-11-17T22:45:37Z",
-   "summary": "The state House Tuesday didn’t touch the four vetoed bills lingering on its calendar, teed up for override votes. House Speaker Destin Hall, R-Caldwell, told reporters Tuesday he still wants to override the vetoes, and the House will have another chance. No more votes will come…"
   }
  ]
 }
