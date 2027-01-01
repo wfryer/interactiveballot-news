@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T15:17:26Z",
+ "generatedAt": "2027-01-01T15:47:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -74,7 +74,7 @@
    "homepage": "https://www.wfae.org",
    "status": {
     "state": "ok",
-    "itemCount": 21,
+    "itemCount": 20,
     "newest": "2026-12-24T00:19:06Z"
    }
   },
@@ -1159,14 +1159,6 @@
    "url": "https://www.wunc.org/politics/2026-11-17/nc-speaker-destin-hall-house-republicans",
    "published": "2026-11-17T21:47:29Z",
    "summary": "Hall pointed to a blue wave election and an \"uncontested U.S. Senate race\" as reasons for House Republicans' loss of at least 22 seats, putting the party in the minority for the first time since 2010."
-  },
-  {
-   "id": "10d79ede17d8",
-   "source": "wfae",
-   "title": "House Democrats choose leadership team for majority, Mecklenburg reps to hold prominent roles",
-   "url": "https://www.wfae.org/politics/2026-11-17/house-democrats-choose-leadership-team-for-majority-mecklenburg-reps-to-hold-prominent-roles",
-   "published": "2026-11-17T15:40:28Z",
-   "summary": "North Carolina House Democrats have elected their leadership team for next year as they prepare to take the majority in the chamber.Rep. Deb Butler of Wilmington will serve as speaker pro tempore under incoming House Speaker Robert Reives of Chatham County.Rep. Terry Brown of…"
   }
  ]
 }
