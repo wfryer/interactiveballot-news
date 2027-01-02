@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:47:07Z",
+ "generatedAt": "2027-01-02T00:32:08Z",
  "sources": [
   {
    "id": "ncsbe",
@@ -44,7 +44,7 @@
    "homepage": "https://ncnewsline.com",
    "status": {
     "state": "ok",
-    "itemCount": 38,
+    "itemCount": 37,
     "newest": "2026-12-31T11:05:12Z"
    }
   },
@@ -1095,14 +1095,6 @@
    "url": "https://www.wfae.org/politics/2026-11-18/cms-breakup-proposal-may-wait-but-lawmaker-pushes-for-new-election-for-all-board-seats",
    "published": "2026-11-18T19:21:38Z",
    "summary": "State Rep. David Willis says his proposal to split Charlotte-Mecklenburg Schools into two districts may need to wait while officials study whether such a move is feasible. Instead, Willis said he plans to push for a special election that would put all nine CMS Board of Education…"
-  },
-  {
-   "id": "6ca62256694f",
-   "source": "ncnewsline",
-   "title": "‘Handing them out like candy’: NC GOP lawmakers give new jobs to outgoing colleagues",
-   "url": "https://ncnewsline.com/2026/11/17/handing-them-out-like-candy-nc-gop-lawmakers-give-new-jobs-to-outgoing-colleagues/",
-   "published": "2026-11-18T00:30:39Z",
-   "summary": "North Carolina lawmakers approved a package of appointments Tuesday, handing eight outgoing Republicans in the General Assembly jobs on public boards and other powerful positions. The appointments bill passed the Senate by a 28-17 vote. The House of Representatives approved the…"
   }
  ]
 }
